@@ -18,7 +18,7 @@ When an issue is ready to be presented to the full forum, a representative of th
         * Remember that the MPI Forum no longer uses LaTeX markup within the official document itself, which means that pull requests should also not include such macros. It might be helpful to include this markup in internal versions of the document to assist reading, but it must be removed in the official pull request.
     * Before the pull request can be completed, it must be reviewed by at least one member of each chapter committee from the chapters which the pull request changes.
          * The reviewers should check the pull request for a correct implementation of the ticket, not the validity of the ticket itself. This review is to ensure the correctness of the patch. Please do not abuse it to inject editorial control.
-1. In the description of the issue, the pull request should be referenced by using `mpi-forum/mpi-standard#<issue number>` on the pull request, the appropriate issue should be referenced by using the text `Closes <source organization>/<source repository>#<issue number>`.
+1. In the commit of the pull request, the issue should be referenced by using the text `Closes mpi-forum/mpi-issues#<issue-number>`.
     * This will allow GitHub to add internal links to make it easy for people to navigate between issues and pull requests and will also automatically close the issue if/when the pull request is merged into the main document.
 1. After the issue has completed its reading and before the two week deadline for the first vote, the reviews of the pull request should be completed.
     * Reviewers can indicate their approval on the pull request commenting on the pull request directly.
