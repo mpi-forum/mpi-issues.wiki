@@ -1,22 +1,18 @@
 # Welcome
 
-Welcome to the MPI Standard source repository. This repository is kept private to prevent unauthorized versions of the MPI Standard from being created, however access will be freely granted to anyone willing to agree to these requirements:
+Welcome to the MPI Standard issues repository. This repository is public to allow anyone to participate in the MPI Forum by viewing and contributing to issues. The associated source code for the MPI Standard however, is kept private to avoid allowing unofficial copies of the MPI Standard to be easily created. Access to that repository will be freely granted to anyone willing to agree to these requirements:
 
-  1. The source code of the MPI Standard must always be kept in a private repository. Bitbucket will enforce that this remains true for Bitbucket hosted repositories, but this must also be true for unofficial repositories hosted elsewhere (Github, Gitlab, etc.).
+  1. The source code of the MPI Standard must always be kept in a private repository. Github will enforce that this remains true for Github hosted repositories, but this must also be true for unofficial repositories hosted elsewhere (Bitbucket, GitLab, local repositories, etc.).
 
   1. All publicly available compiled versions of the MPI Standard must include the watermarks indicating that it is a draft version of the MPI Standard and not an official version.
 
-  1. Anyone requesting access to the source code must have an account on Bitbucket to more easily access management.
+  1. Anyone requesting access to the source code must have an account on GitHub to more easily access management.
 
-These requirements are not meant to be exclusionary, only to prevent unofficial versions of the MPI Standard from being created and causing confusion for users.
-
-# Default Access
-
-By default, anyone who has not logged in to Bitbucket or does not have access to the repository will be able to view Issues and this Wiki page. The source code and pull requests (implementations of issues) are not public and require specific access. To request access, send email to Wesley Bland or Jeff Squyres.
+These requirements are not meant to be exclusionary, only to prevent unofficial versions of the MPI Standard from being created and causing confusion for users. To get access to the source repository, send an email to Wesley Bland or Jeff Squyres.
 
 # Working Groups
 
-Each working group has its own repository and wiki page:
+Each working group has its own organization and repository:
 
 * 
 
