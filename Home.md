@@ -14,7 +14,7 @@ These requirements are not meant to be exclusionary, only to prevent unofficial 
 
 Each working group has its own organization and repository:
 
-* 
+* [Tools Working Group](https://github.com/mpiwg-tools)
 
 # Workflows
 
