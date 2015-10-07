@@ -14,6 +14,10 @@ These requirements are not meant to be exclusionary, only to prevent unofficial 
 
 Each working group has its own organization and repository:
 
+* [Fault Tolerance Working Group](https://github.com/mpiwg-ft)
+* [Hybrid Working Group](https://github.com/mpiwg-hybrid)
+* [Point to Point Working Group](https://github.com/mpiwg-p2p)
+* [RMA Working Group](https://github.com/mpiwg-rma)
 * [Tools Working Group](https://github.com/mpiwg-tools)
 
 # Workflows
