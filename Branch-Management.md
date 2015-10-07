@@ -1,5 +1,9 @@
 # Workflow for Management of MPI Standard Branches #
 
+## Introduction ##
+
+The majority of this page is for the maintainers of the MPI Standard (document editor, chapter authors, etc.). In general, it does not apply to those submitting pull requests. However, it is good to have an understanding of how we will organize things, so feel free to read on.
+
 ## Branches ##
 
 The MPI Standard document is maintained in Git with branches for each major version. This means all versions released with the major version `3.x` will be in the branch named `mpi-3.x`.
