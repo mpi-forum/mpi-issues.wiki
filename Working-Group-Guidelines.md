@@ -24,7 +24,7 @@ Then click the "Invite member" button:
 
 [[attachments/wg-invite-member.png]]
 
-Then enter their GitHub username/email/etc. to find the right person. If they don't have an account already, they will have to create one first.
+Then enter their GitHub username/email/etc. to find the right person. If they don't have an account already, they will have to create one first. There should be two teams in each working group, one for owners and one for members. The **WG Members** team should include everyone who will have write access to the working group's repositories. The **Owners** team will only include the people who will administer the team (such as adding other users). You should add members to the appropriate teams.
 
 ## Workflow
 
