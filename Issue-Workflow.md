@@ -2,7 +2,7 @@
 
 The usual workflow of an issue (formerly a ticket) in the MPI Forum is to be discussed first in a working group and then presented to the full forum for consideration. Similarly, when creating an issue in the MPI Forum repository, issues should usually come first through a working group. There are times where a minor ticket can be proposed by an individual for simplicity, but generally it is a good idea to have the working groups vet ideas first.
 
-Working groups have their own repositories which are forked from the main source code repository. To request access to these repositories in order to write a text change, contact the chair of the appropriate working group. If a repository isn't yet set up, contact Wesley Bland or Jeff Squyres to help set things up.
+Working groups have their own repositories which are forked from the main source code repository. To request access to these repositories in order to write a text change, contact the chair of the appropriate working group. If a repository isn't yet set up, contact Wesley Bland ([@wesbland](https://github.com/wesbland)) or Jeff Squyres ([@jsquyres](https://github.com/jsquyres)) to help set things up.
 
 When an issue is ready to be presented to the full forum, a representative of the working group should begin the process of presenting the issue according to the guidelines below:
 
