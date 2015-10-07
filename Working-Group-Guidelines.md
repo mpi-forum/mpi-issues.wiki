@@ -34,3 +34,5 @@ Just as working groups are welcome self-organize, how each working group decides
 * Another public repository can keep track of the business of the working group (internal issues/wiki/etc.)
 
 While a working group is working on issues that are not ready for the full MPI Forum, it should create branches on it's own fork of the source (mpiwg-<wg>/mpi-standard). When the text is ready, it should get an issue on the main MPI Forum issues repository [mpi-forum/mpi-issues](http://github.com/mpi-forum/mpi-issues) and create a pull request from the working group's fork of mpi-standard back to the main repository [mpi-forum/mpi-standard](http://github.com/mpi-forum/mpi-standard). From this point, the [[Issue Workflow]] should be followed.
+
+Remember that any issues that are internal to the working group are not considered the "official issue" and therefore don't count as publicizing for readings/votes/etc. Only the issues in the main [mpi-forum/mpi-issues](http://github.com/mpi-forum/mpi-issues) repository fulfill the requirements.
