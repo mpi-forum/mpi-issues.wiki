@@ -6,7 +6,7 @@ The MPI Standard document is maintained in Git with branches for each major vers
 
 ## Multiple Versions ##
 
-At some point, the MPI Forum could be working on multiple versions of the Standard at the same time. For instance, if the MPI Forum is working on MPI 3.2 while simultaneously working on MPI 4.0, there will be an `mpi-3.x` branch and an `mpi-4.x` branch. Issues which are targeted for MPI 4.0 but not for MPI 3.2 should only be pushed into the `mpi-4.x` branch. However, all issues targeted for the `mpi-3.x` series should be pushed into both branches. When creating a pull request, use the earliest branch (still being used) where your issue applies and the patches can be pulled forward into new branches as needed.
+At some point, the MPI Forum could be working on multiple versions of the Standard at the same time. For instance, if the MPI Forum is working on MPI 3.2 while simultaneously working on MPI 4.0, there will be an `mpi-3.x` branch and an `mpi-4.x` branch. Issues which are targeted for MPI 4.0 but not for MPI 3.2 should only be pushed into the `mpi-4.x` branch. However, all issues targeted for the `mpi-3.x` series will be applied to both branches. When creating a pull request, use the earliest branch (still being used) where your issue applies and the patches can be pulled forward into new branches as needed.
 
 ### Merging with Multiple Versions ###
 
