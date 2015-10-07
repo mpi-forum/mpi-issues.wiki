@@ -28,5 +28,6 @@ Each working group has its own organization and repository:
 
 # Migration from SVN / Trac
 
+* [[Timeline for the migration]]
 * [[Migrating Working Group wiki pages]]
 * [[Migrating old Trac tickets to Github issues]]
