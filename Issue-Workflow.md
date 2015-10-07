@@ -1,4 +1,4 @@
-# MPI Forum Workflow Guidelines for New Issues #
+# Guidelines for New Issues #
 
 The usual workflow of an issue (formerly a ticket) in the MPI Forum is to be discussed first in a working group and then presented to the full forum for consideration. Similarly, when creating an issue in the MPI Forum repository, issues should usually come first through a working group. There are times where a minor ticket can be proposed by an individual for simplicity, but generally it is a good idea to have the working groups vet ideas first.
 
