@@ -1,7 +1,7 @@
-* **7 Oct 2015:** SVN is read-only now
+* **7 Oct 2015:** SVN is read-only
   * You need to start filing pull requests
 * **7 Oct 2015:** Send your Github usernames to Wesley / Jeff
-* **30 Oct 2015:** Trac will be read-only 
+* **30 Oct 2015:** Trac is be read-only 
   * Working groups can no longer edit wiki pages on Trac!
   * Working groups must migrate Trac wiki pages to Github wiki pages
   * Working groups must migrate Trac tickets to Github issues
