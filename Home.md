@@ -8,7 +8,7 @@ Welcome to the MPI Standard issues repository. This repository is public to allo
 
   1. Anyone requesting access to the source code must have an account on GitHub to more easily access management.
 
-These requirements are not meant to be exclusionary, only to prevent unofficial versions of the MPI Standard from being created and causing confusion for users. To get access to the source repository, send an email to Wesley Bland or Jeff Squyres.
+These requirements are not meant to be exclusionary, only to prevent unofficial versions of the MPI Standard from being created and causing confusion for users. To get access to the source repository, send an email to Wesley Bland (@wesbland) or Jeff Squyres (@jsquyres).
 
 # Working Groups
 
