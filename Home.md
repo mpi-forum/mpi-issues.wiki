@@ -25,3 +25,8 @@ Each working group has its own organization and repository:
 * [[Issue Workflow]]
 * [[Branch Management]]
 * [[Working Group Guidelines]]
+
+Migration from SVN / Trac
+
+* [[Migrating Working Group wiki pages]]
+* [[Migrating old Trac tickets to Github issues]]
