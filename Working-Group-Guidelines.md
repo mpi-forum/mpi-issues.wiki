@@ -28,7 +28,7 @@ Then enter their GitHub username/email/etc. to find the right person. If they do
 
 ## Workflow
 
-Just as working groups are welcome self-organize, how each working group decides on its workflow is also free to be changed. A suggested model is to be similar to the main MPI Forum organization:
+Just as working groups are welcome to self-organize, how each working group decides on its workflow is also free to be changed. A suggested model is to be similar to the main MPI Forum organization:
 
 * The source of the MPI Standard should be in a fork of `mpi-forum/mpi-standard`. This repository must be kept private to comply with the MPI Forum rules.
 * Another public repository can keep track of the business of the working group (internal issues/wiki/etc.)
