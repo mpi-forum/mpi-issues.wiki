@@ -7,6 +7,8 @@ As such, working groups are ***STRONGLY*** advised to migrate their wiki pages t
 
 # Overview
 
+Working groups are responsible for migrating their own wiki pages.  No wiki pages will be migrated automatically.
+
 Migrating your wiki pages is not difficult.  The general workflow is:
 
 1. Open a Trac wiki page
