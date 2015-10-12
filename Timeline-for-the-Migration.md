@@ -3,6 +3,7 @@ Below is the expected timeline for the MPI Forum SVN+Trac to Git+Github migratio
 * **7 Oct 2015:** 
   * SVN has been made read-only.
   * MPI Forum members need to send their Github usernames to Wesley / Jeff
+
 * **30 Oct 2015:**
   * Trac will be made read-only.  This means:
     * Working groups can no longer edit wiki pages on Trac (!)
