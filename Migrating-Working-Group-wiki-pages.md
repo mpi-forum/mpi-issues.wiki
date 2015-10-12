@@ -52,7 +52,7 @@ Here's a list of some wiki differences that you'll likely need to update when yo
   * Github: `# Title` (use more hashes for smaller sections)
 
 * Images are different:
-  * Trac: ``
+  * Trac: `[[image(URL)]]`
   * Github: `![Alt text](URL of image)`
   * Note that you can add images directly to the wiki repository, and then link to them 
 
