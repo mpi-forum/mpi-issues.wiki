@@ -41,14 +41,19 @@ When an issue is ready to be presented to the full Forum, a representative of th
     * The author should generally reduce the number of commits in the branch to no more than one patch per issue.
         * An interactive [`git rebase`](https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History) can be used to squash down to fewer commits. This helps to simplify the review process.
         * Remember that the MPI Forum no longer uses LaTeX markup within the official document itself, which means that pull requests should not include change macros. It might be helpful to include this markup in internal versions of the document to assist reading, but it must be removed in the official pull request.
-    * Before the pull request can be completed, it must be reviewed by at least one member of each chapter committee from the chapters which the pull request changes.
-        * The reviewers should check the pull request for a correct implementation of the ticket, not the validity of the ticket itself. **This review is to ensure the correctness of the patch.** Please do not abuse the review process to assert editorial control.
 1. In the last commit of the pull request, include the text `Closes mpi-forum/mpi-issues#<issue-number>`.  This does two things:
     * Allows Github to link the pull request from the issue.
     * Allows Github to automatically close the issue if/when the pull request is merged.
-1. After the issue has completed its reading and before the two week deadline for the first vote, the reviews of the pull request must be completed.
-    * Reviewers can indicate their approval on the pull request by adding comments (e.g., using the "thumbs up" or "thumbs down" emoticons, :+1: or :-1:, which are `:+1:` and `:-1:`, respectively)
-    * If the author needs to make a change to the pull request, simply update the original branch which is being used as the source for the pull request.  Github will automatically update the pull request.
+
+### Progression of the issue / pull request
+
+1. General comments should be made on the public issue.  The idea is to be open and allow the public to make comments.
+1. The private pull request, however, must be reviewed by at least one member of each chapter committee from the chapters which the pull request changes.
+    * The reviewers should check the pull request for a correct implementation of the ticket, not the validity of the ticket itself. **This review is to ensure the correctness of the patch.** Please do not abuse the review process to assert editorial control.
+    * Pull request reviews must be completed after the issue's reading and before the two week deadline for the first vote.
+    * Reviewers can indicate their approval **on the pull request** by adding comments (e.g., using the "thumbs up" or "thumbs down" emoticons, :+1: or :-1:, which are `:+1:` and `:-1:`, respectively).
+    * Reviewers can make comments directly on the (private) pull request, but should limit themselves to editorial comments only (i.e., to make the pull request correct).  ***All other comments should occur in public on the corresponding issue.***
+    * If the author needs to make a change to the (private) pull request, simply update the original branch which is being used as the source for the pull request.  Github will automatically update the pull request.
 1. After the issue has passed the second vote, the MPI Standard Document Editor can merge the pull request by clicking the `Merge Pull Request` button.
     * This will automatically merge the branch associated with the pull request with the most recent version of the branch which the pull request is targeting.
     * If the pull request's branch has deviated from the original branch, the original author and/or chapter committees may need to review any conflicts and update the pull request.
