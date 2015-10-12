@@ -17,7 +17,7 @@ Hence, ticket authors will need to both migrate their Trac ticket (which is very
 
 # General workflow
 
-The general workflow for Migrating Trac tickets is twofold:
+The general workflow for Migrating Trac tickets is threefold:
 
 1. Open a public Github issue
    1. Copy the content from an existing Trac ticket
