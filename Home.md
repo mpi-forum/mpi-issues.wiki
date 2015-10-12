@@ -29,7 +29,9 @@ The idea is that each working group does work in their own organization, and the
 1. Files a public issue against against [mpi-forum/mpi-issues](https://github.com/mpi-forum/mpi-issues)
 1. Files a corresponding private pull request (since it contains document source code) against [mpi-forum/mpi-standard](https://github.com/mpi-forum/mpi-standard) (or other relevant private document repo)
 
-![](https://raw.githubusercontent.com/wiki/mpi-forum/mpi-issues/attachments/general-mpi-forum-github-scheme.png)
+![Overview of MPI Forum github usage](https://raw.githubusercontent.com/wiki/mpi-forum/mpi-issues/attachments/general-mpi-forum-github-scheme.png)
+
+Details for specific workflows are described below.
 
 # Workflows
 
