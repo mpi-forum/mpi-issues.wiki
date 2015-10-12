@@ -14,9 +14,9 @@ These requirements are not meant to be exclusionary, only to prevent unofficial 
 
 To get access to the private source repository, send an email to Wesley Bland ([@wesbland](https://github.com/wesbland)) or Jeff Squyres ([@jsquyres](https://github.com/jsquyres)).
 
-# Working Groups
+# Overview of Github usage
 
-Each working group has its own organization and repository:
+Each MPI Forum working group has its own Github organization and repository(ies):
 
 * [Fault Tolerance Working Group](https://github.com/mpiwg-ft)
 * [Hybrid Working Group](https://github.com/mpiwg-hybrid)
@@ -24,6 +24,7 @@ Each working group has its own organization and repository:
 * [RMA Working Group](https://github.com/mpiwg-rma)
 * [Tools Working Group](https://github.com/mpiwg-tools)
 
+The idea is that each working group does work in their own organization, and then files issues against [mpi-forum/mpi-issues](https://github.com/mpi-forum/mpi-issues) and pull requests against [mpi-forum/mpi-standard](https://github.com/mpi-forum/mpi-standard) (or other relevant document repo -- remember, the document repos are private).
 # Workflows
 
 * [[Issue Workflow]]
