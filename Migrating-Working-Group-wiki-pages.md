@@ -1,7 +1,7 @@
 Trac will be made read-only as of 30 October, 2015.  After this date:
 
 * Working groups will no longer be able to edit their wiki pages
-* ****It's more annoying/difficult to get the ticket description wiki source** (you can click on the "Plain text" link at the bottom of a ticket page)
+* **It's more annoying/difficult to get the ticket description wiki source** (you can click on the "Plain text" link at the bottom of a ticket page)
 
 Working groups will also no longer be able to obtain their wiki source code (!)**
 
