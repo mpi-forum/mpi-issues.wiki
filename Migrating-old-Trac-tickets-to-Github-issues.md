@@ -1,7 +1,7 @@
 Trac will be made read-only as of 30 October, 2015. After this date:
 
 * Ticket authors will no longer be able to edit their old tickets
-* **Ticket authors will also no longer be able to obtain their ticket source code (!)**
+* **It's much more annoying/difficult to get the ticket description wiki source**
 
 As such, ticket authors are ***STRONGLY*** advised to migrate their tickets to Github before 30 October, 2015.
 
