@@ -9,7 +9,7 @@ As such, working groups are ***STRONGLY*** advised to migrate their wiki pages t
 
 # Overview
 
-Working groups are responsible for migrating their own wiki pages.  No wiki pages will be migrated automatically.
+Working groups are responsible for migrating their own wiki pages.  No wiki pages will be migrated automatically. The old Trac wiki pages will not be deleted and can still be linked to for history, but new content must be created on the new GitHub wiki.
 
 Migrating your wiki pages is not difficult.  The general workflow is:
 
