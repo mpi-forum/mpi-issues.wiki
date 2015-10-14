@@ -38,8 +38,8 @@ When an issue is ready to be presented to the full Forum, a representative of th
       * The `base fork` box should indicate the `mpi-standard` repository and the `base` box should indicated the desired branch (e.g., `mpi-3.x` for MPI-3 based tickets).
       * The `head fork` box should indicate the repository containing the new branch and the `compare` box should indicated the desired branch.
     * The title and description of the pull request can be a shortened version of the description as it will largely duplicate the text in the issue itself.
-    * The author should generally reduce the number of commits in the branch to no more than one patch per issue.
-        * An interactive [`git rebase`](https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History) can be used to squash down to fewer commits. This helps to simplify the review process.
+    * There is no requirement for reducing the number of commits in a branch to one (via squashing). Branches can either have multiple commits or be squashed in whatever way makes sense for each pull request.
+        * An interactive [`git rebase`](https://git-scm.com/book/en/v2/Git-Tools-Rewriting-History) can be used to squash down to fewer commits when necessary. This helps to simplify the review process.
         * Remember that the MPI Forum no longer uses LaTeX markup within the official document itself, which means that pull requests should not include change macros. It might be helpful to include this markup in internal versions of the document to assist reading, but it must be removed in the official pull request.
 1. In the last commit of the pull request, include the text `Closes mpi-forum/mpi-issues#<issue-number>`.  This does two things:
     * Allows Github to link the pull request from the issue.
