@@ -58,6 +58,8 @@ Receiving objects: 100% (4482/4482), 64.54 MiB | 1.39 MiB/s, done.
 Resolving deltas: 100% (2471/2471), done.
 Checking connectivity... done.
 
+# Once you have cloned the repo, cd into the directory to see
+# all the files that have been checked out.
 $ cd mpi-standard
 ```
 
