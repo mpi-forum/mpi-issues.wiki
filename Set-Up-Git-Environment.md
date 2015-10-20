@@ -65,6 +65,12 @@ $ cd mpi-standard
 
 This *clone* operation made a complete copy of the `mpi-standard` repo, and added a *git remote* named `origin` back to the repository.  A *git remote* is simply a little meta data specifying where the upstream repository is -- it allows the `git` command to know where to talk when you push and pull data upstream.
 
+```sh
+$ git remote -v
+origin    git@github.com:mpi-forum/mpi-standard.git (fetch)
+origin    git@github.com:mpi-forum/mpi-standard.git (push)
+```
+
 By default, you will now have checked out the current branch of the MPI Standard (3.x as of this writing). You can tell this by running a simple command:
 
 ```sh
