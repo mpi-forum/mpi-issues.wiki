@@ -91,7 +91,21 @@ From github.com:mpiwg-ft/mpi-standard
  * [new branch]        ulfm/rma-flushadvice -> ftwg/ulfm/rma-flushadvice
 ```
 
-Now at this point we also want to create a user fork of `mpi-forum/mpi-standard` on the GitHub site.  This user fork will be used to submit pull requests back to the main MPI Standard repository.  We can do this via the web interface by visiting: https://github.com/mpi-forum/mpi-standard/fork.
+Now at this point we also want to create a user fork of `mpi-forum/mpi-standard` on the GitHub site.  This user fork will be used to submit pull requests back to the main MPI Standard repository.  We can do this via the web interface by visiting: https://github.com/mpi-forum/mpi-standard/fork. Once that is set up, you can add that remote in the same way you added the working group. Note that my username is wesbland. You should substitute in your own.
+
+```sh
+$ git remote add wesbland git@github.com:wesbland/mpi-standard.git
+
+$ git fetch wesbland
+remote: Counting objects: 1615, done.
+remote: Total 1615 (delta 169), reused 169 (delta 169), pack-reused 1446
+Receiving objects: 100% (1615/1615), 3.35 MiB | 2.88 MiB/s, done.
+Resolving deltas: 100% (982/982), completed with 46 local objects.
+From github.com:mpiwg-ft/mpi-standard
+ * [new branch]        mpi-1.x    -> wesbland/mpi-1.x
+ * [new branch]        mpi-2.x    -> wesbland/mpi-2.x
+ * [new branch]        mpi-3.x    -> wesbland/mpi-3.x
+```
 
 # More Guides
 For more guides on how to use Git and GitHub with the MPI Forum, see the pages below:
