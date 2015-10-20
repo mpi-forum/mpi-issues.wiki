@@ -77,6 +77,7 @@ $ git remote rename origin main
 $ git remote -v
 main	git@github.com:mpi-forum/mpi-standard.git (fetch)
 main	git@github.com:mpi-forum/mpi-standard.git (push)
+```
 
 If you participate in working groups in addition to the main MPI Forum, you may want to add a *git remote* for each working group's git repository to your local git clone.  This will allow you to interact with those working group repos in addition to the main MPI Forum git repo.
 
