@@ -41,7 +41,9 @@ Add the following to your `~/.gitconfig` file.  Don't forget to change the user 
 
 # Obtaining a GitHub Account
 
-Sign up right at the top of this page by clicking the green sign up button. Once you've signed up for your account, send an email to Wesley Bland ([@wesbland](https://github.com/wesbland)) or Jeff Squyres ([@jsquyres](https://github.com/jsquyres)). This will give you read-only access to the source code for the MPI Standard (assuming you accept the simple [rules](https://github.com/mpi-forum/mpi-issues/wiki)) and will allow you to create new issues and have existing issues be assigned to you.
+If you don't have a GitHub account (i.e., you're not logged in to Github), sign up at the top of this page by clicking the green sign up button.
+
+Once you've signed up for your account, send an email to Wesley Bland ([@wesbland](https://github.com/wesbland)) or Jeff Squyres ([@jsquyres](https://github.com/jsquyres)).  They will give you read-only access to the source code for the MPI Standard (assuming you accept the simple [rules](https://github.com/mpi-forum/mpi-issues/wiki)). This will also allow you to create new issues and have existing issues be assigned to you.
 
 # Setting Up A New Local Developer Repository
 
