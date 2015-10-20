@@ -69,7 +69,9 @@ $ git branch
 * mpi-3.x
 ```
 
-If you participate in working groups in addition to the main MPI Forum, you may want to add their remotes to your local repository as well. Below, we show how this works for the Fault Tolerance Working Group. You can find your working group's repository from the [main wiki page](https://github.com/mpi-forum/mpi-issues/wiki#overview-of-github-usage).
+If you participate in working groups in addition to the main MPI Forum, you may want to add a *git remote* for each working group's git repository to your local git clone.  This will allow you to interact with those working group repos in addition to the main MPI Forum git repo.
+
+Below, we show how to add a git remote for the Fault Tolerance Working Group. You can find your working group's git repository from the [main wiki page](https://github.com/mpi-forum/mpi-issues/wiki#overview-of-github-usage).
 
 ```sh
 $ git remote add ftwg git@github.com:mpiwg-ft/mpi-standard.git
