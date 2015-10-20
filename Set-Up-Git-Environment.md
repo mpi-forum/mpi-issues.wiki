@@ -124,6 +124,10 @@ From github.com:mpiwg-ft/mpi-standard
  * [new branch]        ulfm/rma-flushadvice -> ftwg/ulfm/rma-flushadvice
 ```
 
+Note, too, that you can `git fetch --all`, which will fetch all data from all remotes.
+
+# Fork the MPI Forum mpi-standard repo (on GitHub)
+
 Now at this point we also want to create a user fork of `mpi-forum/mpi-standard` on the GitHub site.  This user fork will be used to submit pull requests back to the main MPI Standard repository.  We can do this via the web interface by visiting: https://github.com/mpi-forum/mpi-standard/fork. Once that is set up, you can add that remote in the same way you added the working group. Note that my username is wesbland. You should substitute in your own.
 
 ```sh
