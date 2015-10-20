@@ -132,8 +132,11 @@ ftwg	git@github.com:mpiwg-ft/mpi-standard.git (fetch)
 ftwg	git@github.com:mpiwg-ft/mpi-standard.git (push)
 main	git@github.com:mpi-forum/mpi-standard.git (fetch)
 main	git@github.com:mpi-forum/mpi-standard.git (push)
+```
 
-# Now let's fetch all available data from the ftwg remote.
+Once this remote has been added, let's fetch all available data from the `ftwg` remote:
+
+```sh
 $ git fetch ftwg
 remote: Counting objects: 1615, done.
 remote: Total 1615 (delta 169), reused 169 (delta 169), pack-reused 1446
