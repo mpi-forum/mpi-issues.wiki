@@ -160,8 +160,8 @@ The `mpi-forum/mpi-standard` repo on GitHub (https://github.com/mpi-forum/mpi-st
 
 Members can create a GitHub *fork* of the `mpi-forum/mpi-standard` repo.
 
-* A *GitHub fork* is essentially a clone of the `mpi-standard` repo **at GitHub** that is located in a GitHub user's personal account.  For example, if user `jdinan` forks the `mpi-forum/mpi-standard` repo, he will end up with a `jdinan/mpi-standard` repo.
-* Just like the main `mpi-forum/mpi-standard` repo, the `jdinan/mpi-standard` repo will be private and not viewable by those who are not members of the `mpi-forum` GitHub organization.
+* A *GitHub fork* is essentially a clone of the `mpi-standard` repo hosted at github.com in a GitHub user's personal account.  For example, if user `wesbland` forks the `mpi-forum/mpi-standard` repo, he will end up with a `wesbland/mpi-standard` repo.
+* Just like the main `mpi-forum/mpi-standard` repo, the `wesbland/mpi-standard` repo will be private and not viewable by those who are not members of the `mpi-forum` GitHub organization.
 * The reason individual MPI Forum members make their own forks is because the MPI Forum repository is only writable by the Editor of the MPI Forum.  As such, MPI Forum members propose new text for the document by pushing git commits containing their proposed changes *to their own fork*, and then creating a GitHub *pull request* back to the main `mpi-forum/mpi-standard` repository (we'll get to the details of how to create a pull request a little later).
 
 Create a fork of `mpi-forum/mpi-standard` via the GitHub web interface by visiting https://github.com/mpi-forum/mpi-standard/fork. Once the fork is created, you can add that remote in the same way you added the working group remote. Note that my username is wesbland. You should substitute in your own.
