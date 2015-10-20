@@ -47,8 +47,7 @@ Once you've signed up for your account, send an email to Wesley Bland ([@wesblan
 
 # Setting Up A New Local Developer Repository
 
-Here we _clone_ the primary MPI Forum repository to our local machine.  This
-gives us a complete local copy of the repository history.
+Here we _clone_ the primary MPI Forum repository for the MPI standard document to our local machine.  This gives us a complete local copy of the repository history:
 
 ```sh
 $ git clone git@github.com:mpi-forum/mpi-standard.git
