@@ -177,8 +177,26 @@ Once the fork is created, you can add that remote in the same way you added the 
 # remote name to your liking).
 $ git remote add myfork git@github.com:wesbland/mpi-standard.git
 
-# Download all the data from the "wesbland" GitHub fork.
-$ git fetch myfork
+# You can see the new "myfork" remote:
+$ git remote -v
+ftwg	git@github.com:mpiwg-ft/mpi-standard.git (fetch)
+ftwg	git@github.com:mpiwg-ft/mpi-standard.git (push)
+main	git@github.com:mpi-forum/mpi-standard.git (fetch)
+main	git@github.com:mpi-forum/mpi-standard.git (push)
+myfork	git@github.com:wesbland/mpi-standard.git (fetch)
+myfork	git@github.com:wesbland/mpi-standard.git (push)
+```
+
+Just like above, let's now download all the data from the new remote we just added:
+
+```sh
+# Download data from all the remotes that we have defined.
+# Note that there is nothing new to download from "ftwg" and "main"
+# in this case.
+$ git fetch --all
+Fetching ftwg
+Fetching main
+Fetching myfork
 remote: Counting objects: 1615, done.
 remote: Total 1615 (delta 169), reused 169 (delta 169), pack-reused 1446
 Receiving objects: 100% (1615/1615), 3.35 MiB | 2.88 MiB/s, done.
@@ -187,14 +205,6 @@ From github.com:mpiwg-ft/mpi-standard
  * [new branch]        mpi-1.x    -> myfork/mpi-1.x
  * [new branch]        mpi-2.x    -> myfork/mpi-2.x
  * [new branch]        mpi-3.x    -> myfork/mpi-3.x
-
-$ git remote -v
-ftwg	git@github.com:mpiwg-ft/mpi-standard.git (fetch)
-ftwg	git@github.com:mpiwg-ft/mpi-standard.git (push)
-main	git@github.com:mpi-forum/mpi-standard.git (fetch)
-main	git@github.com:mpi-forum/mpi-standard.git (push)
-myfork	git@github.com:wesbland/mpi-standard.git (fetch)
-myfork	git@github.com:wesbland/mpi-standard.git (push)
 ```
 
 # More Guides
