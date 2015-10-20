@@ -109,10 +109,10 @@ $ git branch
 I prefer to have each remote in my working copy have a useful name, so I rename the main MPI Forum remote:
 
 ```sh
-$ git remote rename origin main
+$ git remote rename origin mpi-standard
 $ git remote -v
-main	git@github.com:mpi-forum/mpi-standard.git (fetch)
-main	git@github.com:mpi-forum/mpi-standard.git (push)
+mpi-standard	git@github.com:mpi-forum/mpi-standard.git (fetch)
+mpi-standard	git@github.com:mpi-forum/mpi-standard.git (push)
 ```
 
 If you participate in working groups in addition to the main MPI Forum, you may want to add a git remote for each working group's git repository, too.  Adding these remotes will allow you to interact with those working group repos in addition to the main MPI Forum git repo.
@@ -125,13 +125,13 @@ Below, we show how to add a git remote for the Fault Tolerance Working Group. Yo
 # organization repo page.
 $ git remote add ftwg git@github.com:mpiwg-ft/mpi-standard.git
 
-# Notice that you now have remotes for "ftwg" and "main" -- meaning
+# Notice that you now have remotes for "ftwg" and "mpi-standard" -- meaning
 # that you can push and pull to both of these repos from your clone.
 $ git remote -v
 ftwg	git@github.com:mpiwg-ft/mpi-standard.git (fetch)
 ftwg	git@github.com:mpiwg-ft/mpi-standard.git (push)
-main	git@github.com:mpi-forum/mpi-standard.git (fetch)
-main	git@github.com:mpi-forum/mpi-standard.git (push)
+mpi-standard	git@github.com:mpi-forum/mpi-standard.git (fetch)
+mpi-standard	git@github.com:mpi-forum/mpi-standard.git (push)
 ```
 
 Once this remote has been added, let's fetch all available data from the `ftwg` remote:
@@ -181,8 +181,8 @@ $ git remote add myfork git@github.com:wesbland/mpi-standard.git
 $ git remote -v
 ftwg	git@github.com:mpiwg-ft/mpi-standard.git (fetch)
 ftwg	git@github.com:mpiwg-ft/mpi-standard.git (push)
-main	git@github.com:mpi-forum/mpi-standard.git (fetch)
-main	git@github.com:mpi-forum/mpi-standard.git (push)
+mpi-standard	git@github.com:mpi-forum/mpi-standard.git (fetch)
+mpi-standard	git@github.com:mpi-forum/mpi-standard.git (push)
 myfork	git@github.com:wesbland/mpi-standard.git (fetch)
 myfork	git@github.com:wesbland/mpi-standard.git (push)
 ```
