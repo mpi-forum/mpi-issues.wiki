@@ -164,13 +164,17 @@ Members can create a GitHub *fork* of the `mpi-forum/mpi-standard` repo.
 * Just like the main `mpi-forum/mpi-standard` repo, the `wesbland/mpi-standard` repo will be private and not viewable by those who are not members of the `mpi-forum` GitHub organization.
 * The reason individual MPI Forum members make their own forks is because the MPI Forum repository is only writable by the Editor of the MPI Forum.  As such, MPI Forum members propose new text for the document by pushing git commits containing their proposed changes *to their own fork*, and then creating a GitHub *pull request* back to the main `mpi-forum/mpi-standard` repository (we'll get to the details of how to create a pull request a little later).
 
-Create a fork of `mpi-forum/mpi-standard` via the GitHub web interface by visiting https://github.com/mpi-forum/mpi-standard/fork. Once the fork is created, you can add that remote in the same way you added the working group remote. Note that my username is wesbland. You should substitute in your own.
+Create a fork of `mpi-forum/mpi-standard` via the GitHub web interface by visiting https://github.com/mpi-forum/mpi-standard/fork.
+
+Once the fork is created, you can add that remote in the same way you added the working group remote:
 
 ```sh
-# Add a remote for the user "wesbland" and call the remote "myfork"
+# Add a remote for the user "wesbland" and call the remote "myfork".
+# You should substitute in your own username (and possibly a different
+# remote name to your liking).
 $ git remote add myfork git@github.com:wesbland/mpi-standard.git
 
-# Download all the data from the "wesbland" GitHub fork
+# Download all the data from the "wesbland" GitHub fork.
 $ git fetch myfork
 remote: Counting objects: 1615, done.
 remote: Total 1615 (delta 169), reused 169 (delta 169), pack-reused 1446
