@@ -1,0 +1,101 @@
+For those using Git and/or GitHub for the first time, here we give a guide for how to set up your local machine to best interact with the MPI Forum and its working groups' repositories. Thanks to the [Open MPI](https://github.com/open-mpi/ompi/wiki/InitialGitSetup) wiki pages for much of this material.
+
+# Configuring Git
+
+Add the following to your `~/.gitconfig` file.  Don't forget to change the user name/email!
+
+```inifile
+# You need to have name and email values.  If you don't,
+# git will use your_local_username@your_local_hostname,
+# which is almost certainly not what you want.
+[user]
+        name = Joe Developer
+        email = joe@example.org
+
+######################################################
+# The rest of these are optional, but helpful.
+######################################################
+
+[color]
+        diff = auto
+        status = auto
+        branch = auto
+        ui = auto
+
+# Helps to distinguish between changed and untracked files
+[color "status"]
+        added = green
+        changed = red
+        untracked = magenta
+
+# Allows git to create 8-character abbreviated hashes and
+# highlight extra whitespace.
+[core]
+        whitespace = trailing-space,space-before-tab,indent-with-tab
+        abbrev = 8
+
+# Allows better view of commits.
+[alias]
+        graph = log --graph --decorate --abbrev-commit --pretty=oneline
+``` 
+
+# Obtaining a GitHub Account
+
+Sign up right at the top of this page by clicking the green sign up button. Once you've signed up for your account, send an email to Wesley Bland ([@wesbland](https://github.com/wesbland)) or Jeff Squyres ([@jsquyres](https://github.com/jsquyres)). This will give you read-only access to the source code for the MPI Standard (assuming you accept the simple [rules](https://github.com/mpi-forum/mpi-issues/wiki)) and will allow you to create new issues and have existing issues be assigned to you.
+
+# Setting Up A New Local Developer Repository
+
+Here we _clone_ the primary MPI Forum repository to our local machine.  This
+gives us a complete local copy of the repository history.
+
+```sh
+$ git clone git@github.com:mpi-forum/mpi-standard.git
+Cloning into 'mpi-standard'...
+remote: Counting objects: 4482, done.
+remote: Total 4482 (delta 0), reused 0 (delta 0), pack-reused 4482
+Receiving objects: 100% (4482/4482), 64.54 MiB | 1.39 MiB/s, done.
+Resolving deltas: 100% (2471/2471), done.
+Checking connectivity... done.
+
+$ cd mpi-standard
+
+```
+
+By default, you will now have checked out the current branch of the MPI Standard (3.x as of this writing). You can tell this by running a simple command:
+
+```sh
+$ git branch
+* mpi-3.x
+```
+
+If you participate in working groups in addition to the main MPI Forum, you may want to add their remotes to your local repository as well. Below, we show how this works for the Fault Tolerance Working Group. You can find your working group's repository from the [main wiki page](https://github.com/mpi-forum/mpi-issues/wiki#overview-of-github-usage).
+
+```sh
+$ git remote add ftwg git@github.com:mpiwg-ft/mpi-standard.git
+
+$ git fetch ftwg
+remote: Counting objects: 1615, done.
+remote: Total 1615 (delta 169), reused 169 (delta 169), pack-reused 1446
+Receiving objects: 100% (1615/1615), 3.35 MiB | 2.88 MiB/s, done.
+Resolving deltas: 100% (982/982), completed with 46 local objects.
+From github.com:mpiwg-ft/mpi-standard
+ * [new branch]        cleanup-errhandlers -> ftwg/cleanup-errhandlers
+ * [new branch]        cleanup-free -> ftwg/cleanup-free
+ * [new branch]        errors-abort -> ftwg/errors-abort
+ * [new branch]        free-advice -> ftwg/free-advice
+ * [new branch]        mpi-1.x    -> ftwg/mpi-1.x
+ * [new branch]        mpi-2.x    -> ftwg/mpi-2.x
+ * [new branch]        mpi-3.x    -> ftwg/mpi-3.x
+ * [new branch]        ulfm/ishrink -> ftwg/ulfm/ishrink
+ * [new branch]        ulfm/master -> ftwg/ulfm/master
+ * [new branch]        ulfm/rma-flushadvice -> ftwg/ulfm/rma-flushadvice
+```
+
+Now at this point we also want to create a user fork of `mpi-forum/mpi-standard` on the GitHub site.  This user fork will be used to submit pull requests back to the main MPI Standard repository.  We can do this via the web interface by visiting: https://github.com/mpi-forum/mpi-standard/fork.
+
+# More Guides
+For more guides on how to use Git and GitHub with the MPI Forum, see the pages below:
+
+* [[Creating Simple Pull Request]]
+* [[Working Group Example #1]]
+* [[Working Group Example #2]]
