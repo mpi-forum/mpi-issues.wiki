@@ -18,10 +18,10 @@ To get access to the private source repository, send an email to Wesley Bland ([
 
 If you're just getting started with Git, GitHub, and/or the MPI Forum's usage of Git+GitHub, you should probably read the following wiki pages in order.
 
-* [[Git and GitHub definitions and notation]]
-* [[Overview of the MPI Forum's GitHub usage]]
-* [[Initial Git and GitHub setup]]
-* [[Clone the main MPI standards document repo]]
+1. [[Git and GitHub definitions and notation]]
+1. [[Overview of the MPI Forum's GitHub usage]]
+1. [[Initial Git and GitHub setup]]
+1. [[Clone the main MPI standards document repo]]
 
 # Workflows
 
