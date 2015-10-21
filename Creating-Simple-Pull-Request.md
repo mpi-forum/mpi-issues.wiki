@@ -215,6 +215,10 @@ Below this, if your branch is a single commit, the description of the pull reque
 
 Continuing down the page, you can see all of the changes that would be introduced by the pull request. This page can be used when reading the ticket to the MPI Forum. When you're ready to submit the pull request, push the green "Create pull request" button.
 
+If you put the correct text in the description, it should become a link to the issue in the `mpi-forum/mpi-issues` repository. If you go back to that issue, you should also see a link to the pull request.
+
+![Complete Pull Request](https://raw.githubusercontent.com/wiki/mpi-forum/mpi-issues/attachments/complete-pull-request.png)
+
 # Next Steps
 
-After the pull request has been created and submitted, it's time to go through the normal process of moving an issue through the MPI Forum. YOu'll need to do the usual readings, votes, etc. and can use the GitHub tools available to you to help with this process. As the issue moves through the process, you can update the labels on the issue to reflect its current status and the milestone should show the next meeting where progress will be made.
+After the pull request has been created and submitted, it's time to go through the normal process of moving an issue through the MPI Forum. You'll need to do the usual readings, votes, etc. and can use the GitHub tools available to you to help with this process. As the issue moves through the process, you can update the labels on the issue to reflect its current status and the milestone should show the next meeting where progress will be made.
