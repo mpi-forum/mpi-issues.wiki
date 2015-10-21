@@ -1,4 +1,6 @@
-The majority of this page is for the maintainers of the MPI Standard (document editor, chapter authors, etc.). In general, it does not apply to those submitting pull requests. However, it is good to have an understanding of how we will organize things, so feel free to read on.
+The majority of this page is for the maintainers of the MPI Standard (document editor, chapter authors, etc.). In general, it does not apply to those submitting pull requests.
+
+However, it is good to have an understanding of how we will organize things, so feel free to read on.
 
 ## Branches ##
 
