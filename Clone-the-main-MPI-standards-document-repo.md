@@ -1,4 +1,4 @@
-# Setup A New Local Developer Repository
+# Clone the main MPI standard document repo
 
 Here we _clone_ the primary MPI Forum repository for the MPI standard document to our local machine.  This gives us a complete local copy of the repository history:
 
@@ -31,6 +31,8 @@ $ git branch
 * mpi-3.x
 ```
 
+## Rename the default "origin" remote (optional)
+
 I prefer to have each remote in my working copy have a useful name, so I rename the main MPI Forum remote:
 
 ```sh
@@ -39,6 +41,8 @@ $ git remote -v
 mpi-standard	git@github.com:mpi-forum/mpi-standard.git (fetch)
 mpi-standard	git@github.com:mpi-forum/mpi-standard.git (push)
 ```
+
+## Add remote(s) for Working Group(s)
 
 If you participate in working groups in addition to the main MPI Forum, you may want to add a git remote for each working group's git repository, too.  Adding these remotes will allow you to interact with those working group repos in addition to the main MPI Forum git repo.
 
