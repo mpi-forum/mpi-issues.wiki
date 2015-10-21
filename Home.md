@@ -22,22 +22,16 @@ If you're just getting started with Git, GitHub, and/or the MPI Forum's usage of
 * [[Overview of the MPI Forum's GitHub usage]]
 * [[Initial Git and GitHub setup]]
 * [[Clone the main MPI standards document repo]]
+
+# Workflows
+
 * [[Creating Simple Pull Request]]
 * [[Working Group Example 1]]
 * [[Working Group Example 2]]
-
-# Workflows
 
 * [[Issue Workflow]]
 * [[Branch Management]]
 * [[Working Group Guidelines]]
-
-# Git Guides
-
-* [[Set Up Git Environment]]
-* [[Creating Simple Pull Request]]
-* [[Working Group Example 1]]
-* [[Working Group Example 2]]
 
 # Migration from SVN / Trac
 
