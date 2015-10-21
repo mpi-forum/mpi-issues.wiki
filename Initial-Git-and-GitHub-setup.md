@@ -15,7 +15,7 @@ On Linux, the above two commands will create or edit the `$HOME/.gitconfig` file
 
 You can also place the following in your `$HOME/.gitconfig` file.  These are all optional, but several of us find them useful.
 
-```inifile
+```ini
 [color]
         diff = auto
         status = auto
