@@ -11,9 +11,12 @@ There is a difference between Git and Github:
 
 Git has a concept that is worth defining before going further:
 
-Unlike other version control systems such as Subversion and CVS, git is *distributed*.  Specifically: Subversion and CVS have a single "upstream" repository from which you check out files and then commit changes.
+Unlike other version control systems such as Subversion and CVS, git is *distributed*.  Specifically: 
 
-Git allows you to pull from and push to multiple different remote repositories -- you are not chained to a single upstream repository.  If you're new to git, this may seem crazy / chaotic.  Take it on faith for the moment: working with multiple upstream repositories can be a genuinely useful thing to do (especially within the context of the MPI Forum and its working groups).
+* Subversion and CVS have a single "upstream" repository from which you check out files and then commit changes.
+* Git allows you to pull from and push to multiple different remote repositories -- you are not chained to a single upstream repository.  
+
+If you're new to git, this may seem crazy / chaotic.  Take it on faith for the moment: working with multiple upstream repositories can be a genuinely useful thing to do (especially within the context of the MPI Forum and its working groups).
 
 ## GitHub Concepts
 
