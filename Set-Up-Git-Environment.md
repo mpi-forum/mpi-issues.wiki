@@ -5,7 +5,7 @@ For those using Git and/or GitHub for the first time, here we give a guide for h
 There is a difference between Git and Github:
 
 1. Git is the version control system tool that we use.  You run it on the command line, and/or via an integrated development environment, and/or Git GUI.
-1. GitHub (i.e., github.com) is a hosting site for Git repositories.  It contains a lot of features that we find useful for both code development and collaborative document authoring.
+1. GitHub (i.e., github.com) is a hosting site for Git repositories.  It contains a lot of features and tools surrounding Git repositories that we find useful for both code development and collaborative document authoring.
 
 ## Git Concepts
 
