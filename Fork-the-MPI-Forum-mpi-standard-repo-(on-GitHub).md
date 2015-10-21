@@ -1,6 +1,6 @@
 The [`mpi-forum/mpi-standard`](https://github.com/mpi-forum/mpi-standard/) repo on GitHub is only available to members of the GitHub `mpi-forum` organization.
 
-Members can create a GitHub *fork* of the `mpi-forum/mpi-standard` repo.
+Members can create a GitHub *fork* of the [`mpi-forum/mpi-standard`](https://github.com/mpi-forum/mpi-standard/) repo.
 
 * A *GitHub fork* is essentially a clone of the `mpi-standard` repo hosted at github.com in a GitHub user's personal account.  For example, if user `wesbland` forks the `mpi-forum/mpi-standard` repo, he will end up with a `wesbland/mpi-standard` repo.
 * Just like the main `mpi-forum/mpi-standard` repo, the `wesbland/mpi-standard` repo will be private and not viewable by those who are not members of the `mpi-forum` GitHub organization.
