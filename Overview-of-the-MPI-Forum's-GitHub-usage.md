@@ -1,0 +1,16 @@
+# Overview of the MPI Forum's GitHub usage
+
+Each MPI Forum working group has its own Github organization and repository(ies):
+
+* [Fault Tolerance Working Group](https://github.com/mpiwg-ft)
+* [Hybrid Working Group](https://github.com/mpiwg-hybrid)
+* [Point to Point Working Group](https://github.com/mpiwg-p2p)
+* [RMA Working Group](https://github.com/mpiwg-rma)
+* [Tools Working Group](https://github.com/mpiwg-tools)
+
+The idea is that each working group does work in their own organization, and then:
+
+1. Files a public issue against against [mpi-forum/mpi-issues](https://github.com/mpi-forum/mpi-issues)
+1. Files a corresponding private pull request (since it contains document source code) against [mpi-forum/mpi-standard](https://github.com/mpi-forum/mpi-standard) (or other relevant private document repo)
+
+![Overview of MPI Forum github usage](https://raw.githubusercontent.com/wiki/mpi-forum/mpi-issues/attachments/general-mpi-forum-github-scheme.png)
