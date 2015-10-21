@@ -92,10 +92,3 @@ From github.com:mpiwg-ft/mpi-standard
  * [new branch]        mpi-2.x    -> myfork/mpi-2.x
  * [new branch]        mpi-3.x    -> myfork/mpi-3.x
 ```
-
-# More Guides
-For more guides on how to use Git and GitHub with the MPI Forum, see the pages below:
-
-* [[Creating Simple Pull Request]]
-* [[Working Group Example 1]]
-* [[Working Group Example 2]]
