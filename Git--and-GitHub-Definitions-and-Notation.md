@@ -1,4 +1,4 @@
-# Git / Github Definitions and Notation
+# Git and Github Definitions and Notation
 
 There is a difference between Git and Github:
 
