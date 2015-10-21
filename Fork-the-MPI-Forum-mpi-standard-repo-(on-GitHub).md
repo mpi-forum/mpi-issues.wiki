@@ -1,4 +1,4 @@
-The `mpi-forum/mpi-standard` repo on GitHub (https://github.com/mpi-forum/mpi-standard/) is only available to members of the GitHub `mpi-forum` organization.
+The [`mpi-forum/mpi-standard`](https://github.com/mpi-forum/mpi-standard/) repo on GitHub is only available to members of the GitHub `mpi-forum` organization.
 
 Members can create a GitHub *fork* of the `mpi-forum/mpi-standard` repo.
 
