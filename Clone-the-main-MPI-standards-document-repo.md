@@ -1,4 +1,4 @@
-Here we _clone_ the primary MPI Forum repository for the MPI standard document to our local machine.  This gives us a complete local copy of the repository history:
+Once you have been granted access to the `mpi-forum/mpi-standard` repository, and after you have authenticated to GitHub, you can *clone* the primary MPI Forum repository for the MPI standard document to our local machine.  This gives us a complete local copy of the repository and its history:
 
 ```sh
 $ git clone git@github.com:mpi-forum/mpi-standard.git
