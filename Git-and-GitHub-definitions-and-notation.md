@@ -1,5 +1,3 @@
-# Git and Github Definitions and Notation
-
 There is a difference between Git and Github:
 
 1. Git is the version control system tool that we use.  You run it on the command line, and/or via an integrated development environment, and/or Git GUI.
