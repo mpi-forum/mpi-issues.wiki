@@ -1,6 +1,6 @@
 This page gives a simple example of creating a new pull request and accompanying issue using the MPI Forum GitHub page. Note that this may not always be the best way to bring new issues to the MPI Forum as it is more common for issues to be presented to a working group first, where they will be discussed before being discussed with the full MPI Forum. Other guides will cover that workflow, but this guide provides the simplest example for those who are unfamiliar with Git.
 
-In this guide, we assume that your repository is set up in the same way as the [[Set Up Git Environment]] guide. If you are unfamiliar with Git, you should go through that guide first to set up your local environment in a way that will be easy to work with.
+In this guide, we assume that your repository is set up in the same way as the [[Initial Git setup]] guide. If you are unfamiliar with Git, you should go through that guide first to set up your local environment in a way that will be easy to work with.
 
 # Create an Issue
 
