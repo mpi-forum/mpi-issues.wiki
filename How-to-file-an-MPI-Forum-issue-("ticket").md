@@ -1,5 +1,3 @@
-# Guidelines for New Issues #
-
 The usual workflow of an issue (formerly a "ticket") in the MPI Forum is to be discussed first in a working group and then presented to the full forum for consideration. Similarly, when creating an issue in the MPI Forum repository, issues should usually come first through a working group. There are times where a minor ticket can be proposed by an individual for simplicity, but generally it is a good idea to have the working groups vet ideas first.
 
 Working groups have their own Github organizations and repositories which are forked from the main source code repository (e.g., forked from [mpi-forum/mpi-standard](https://github.com/mpi-forum/mpi-standard)). To request access to these repositories in order to write a text change, contact the chair of the appropriate working group. 
