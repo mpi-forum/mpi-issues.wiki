@@ -18,9 +18,10 @@ If you're just getting started with Git, GitHub, and/or the MPI Forum's usage of
 
 # Workflows
 
-* [[Creating Simple Pull Request]]
-* [[Working Group Example 1]]
-* [[Working Group Example 2]]
+* [[Creating Simple Pull Request]]: The Git/GitHub process for proposing new text directly into the MPI standard repo.
+* There are two common models for how MPI Forum Working Groups interact with their own repos and the main MPI Forum repo:
+  * [[Working Group Example 1]]: The Git/GitHub process for proposing text first into the Fault Tolerance Working Group (FTWG) repo, and then up into the main MPI Forum repo.
+  * [[Working Group Example 2]]: The Git/GitHub process for proposing text first into the Tools Working Group repo, and then up into the main MPI Forum repo.
 
 * [[Issue Workflow]]
 * [[Branch Management]]
