@@ -1,4 +1,4 @@
-Access to the private `mpi-forum/mpi-standard` repository will be freely granted to anyone willing to agree to these requirements:
+Access to the private [`mpi-forum/mpi-standard`](https://github.com/mpi-forum/mpi-standard/) repository will be freely granted to anyone willing to agree to these requirements:
 
   1. The source code of the MPI Standard must always be kept in a private repository. Github will enforce that this remains true for Github hosted repositories, but this must also be true for unofficial repositories hosted elsewhere (Bitbucket, GitLab, local repositories, etc.).
   1. All publicly available compiled versions of the MPI Standard must include the watermarks indicating that it is a draft version of the MPI Standard and not an official version.
