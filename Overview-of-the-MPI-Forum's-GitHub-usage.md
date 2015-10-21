@@ -1,5 +1,3 @@
-# Overview of the MPI Forum's GitHub usage
-
 Each MPI Forum working group has its own Github organization and repository(ies):
 
 * [Fault Tolerance Working Group](https://github.com/mpiwg-ft)
