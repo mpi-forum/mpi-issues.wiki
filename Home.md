@@ -43,8 +43,8 @@ Details for specific workflows are described below.
 
 * [[Set Up Git Environment]]
 * [[Creating Simple Pull Request]]
-* [[Working Group Example #1]]
-* [[Working Group Example #2]]
+* [[Working Group Example 1]]
+* [[Working Group Example 2]]
 
 # Migration from SVN / Trac
 
