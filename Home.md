@@ -20,13 +20,17 @@ If you're just getting started with Git, GitHub, and/or the MPI Forum's usage of
 
 * [[Branch Management]]: How the MPI Forum manages its Git branches in the [`mpi-forum/mpi-standard`](https://github.com/mpi-forum/mpi-standard/) repository.
 
-* [[Creating Simple Pull Request]]: The Git/GitHub process for proposing new text directly into the MPI standard repo.
-* [[How to file an MPI Forum issue ("ticket")]]: Workflow for filing a GitHub issue to add/edit/delete text in an MPI document in the [`mpi-forum/mpi-issues`](https://github.com/mpi-forum/mpi-issues/) public repository.
-* [[Working Group Guidelines]]: Guidelines and suggestions for how Working Groups should interact with their repo and the main MPI Forum repo.  This wiki pages shows two models, which are further explained in the following wiki pages:
-  * [[Working Group Example 1]]: The Git/GitHub process for proposing text first into the Fault Tolerance Working Group (FTWG) repo, and then up into the main MPI Forum repo.
-  * [[Working Group Example 2]]: The Git/GitHub process for proposing text first into the Tools Working Group repo, and then up into the main MPI Forum repo.
+* [[How to file an MPI Forum issue ("ticket")]]: High-level workflow for filing a GitHub issue and corresponding GitHub pull request to add/edit/delete text in an MPI document.
+  * **NOTE:** This wiki page focuses on the GitHub mechanisms.  Examples of corresponding Git commands for filing a GitHub pull request are on wiki pages below.
 
-# Migration from SVN / Trac
+* [[Working Group Guidelines]]: Guidelines and suggestions for how Working Groups should interact with their repo and the main MPI Forum repo.
+  * **NOTE:** This wiki pages shows two suggested models for Working Groups.  Example git commands for each of the two suggested models are described in wiki pages below.
+
+* [[Creating Simple Pull Request]]: The Git/GitHub process for proposing new text directly into the MPI standard repo (i.e., without going through a Working Group).
+* [[Working Group Example 1]]: The Git/GitHub process for proposing text first into the Fault Tolerance Working Group (FTWG) repo, and then up into the main MPI Forum repo.
+* [[Working Group Example 2]]: The Git/GitHub process for proposing text first into the Tools Working Group repo, and then up into the main MPI Forum repo.
+
+# Migration from Subversion / Trac
 
 * [[Timeline for the migration]]
 * [[Migrating Working Group wiki pages]]
