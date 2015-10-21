@@ -10,7 +10,8 @@ If you're just getting started with Git, GitHub, and/or the MPI Forum's usage of
 
 1. [[Git and GitHub definitions and notation]]
 1. [[Overview of the MPI Forum's GitHub usage]]
-1. [[Initial Git and GitHub setup]]
+1. [[Initial Git setup]]
+1. [[Initial GitHub setup]]
 1. [[Access to the MPI Forum private repository]]
 1. [[Clone the main MPI standards document repo]]
 1. [[Fork the MPI Forum mpi standard repo (on GitHub)]]
