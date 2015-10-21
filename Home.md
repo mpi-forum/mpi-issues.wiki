@@ -20,7 +20,7 @@ If you're just getting started with Git, GitHub, and/or the MPI Forum's usage of
 
 * [[Git and GitHub definitions and notation]]
 * [[Overview of the MPI Forum's GitHub usage]]
-* [[Initial Git / GitHub setup]]
+* [[Initial Git and GitHub setup]]
 * [[Clone the main MPI standards document repo]]
 * [[Creating Simple Pull Request]]
 * [[Working Group Example 1]]
