@@ -211,5 +211,5 @@ From github.com:mpiwg-ft/mpi-standard
 For more guides on how to use Git and GitHub with the MPI Forum, see the pages below:
 
 * [[Creating Simple Pull Request]]
-* [[Working Group Example #1]]
-* [[Working Group Example #2]]
+* [[Working Group Example 1]]
+* [[Working Group Example 2]]
