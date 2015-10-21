@@ -1,5 +1,3 @@
-# Clone the main MPI standard document repo
-
 Here we _clone_ the primary MPI Forum repository for the MPI standard document to our local machine.  This gives us a complete local copy of the repository history:
 
 ```sh
