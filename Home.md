@@ -44,3 +44,10 @@ Details for specific workflows are described below.
 * [[Timeline for the migration]]
 * [[Migrating Working Group wiki pages]]
 * [[Migrating old Trac tickets to Github issues]]
+
+# Git Guides
+
+* [[Set Up Git Environment]]
+* [[Creating Simple Pull Request]]
+* [[Working Group Example #1]]
+* [[Working Group Example #2]]
