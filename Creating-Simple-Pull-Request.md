@@ -217,7 +217,7 @@ Continuing down the page, you can see all of the changes that would be introduce
 
 If you put the correct text in the description, it should become a link to the issue in the `mpi-forum/mpi-issues` repository. If you go back to that issue, you should also see a link to the pull request.
 
-![Complete Pull Request](https://raw.githubusercontent.com/wiki/mpi-forum/mpi-issues/attachments/complete-pull-request.png)
+![Complete Issue](https://raw.githubusercontent.com/wiki/mpi-forum/mpi-issues/attachments/complete-issue.png)
 
 # Next Steps
 
