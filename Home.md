@@ -14,24 +14,17 @@ These requirements are not meant to be exclusionary, only to prevent unofficial 
 
 To get access to the private source repository, send an email to Wesley Bland ([@wesbland](https://github.com/wesbland)) or Jeff Squyres ([@jsquyres](https://github.com/jsquyres)).
 
-# Overview of Github usage
+# Getting Started
 
-Each MPI Forum working group has its own Github organization and repository(ies):
+If you're just getting started with Git, GitHub, and/or the MPI Forum's usage of Git+GitHub, you should probably read the following wiki pages in order.
 
-* [Fault Tolerance Working Group](https://github.com/mpiwg-ft)
-* [Hybrid Working Group](https://github.com/mpiwg-hybrid)
-* [Point to Point Working Group](https://github.com/mpiwg-p2p)
-* [RMA Working Group](https://github.com/mpiwg-rma)
-* [Tools Working Group](https://github.com/mpiwg-tools)
-
-The idea is that each working group does work in their own organization, and then:
-
-1. Files a public issue against against [mpi-forum/mpi-issues](https://github.com/mpi-forum/mpi-issues)
-1. Files a corresponding private pull request (since it contains document source code) against [mpi-forum/mpi-standard](https://github.com/mpi-forum/mpi-standard) (or other relevant private document repo)
-
-![Overview of MPI Forum github usage](https://raw.githubusercontent.com/wiki/mpi-forum/mpi-issues/attachments/general-mpi-forum-github-scheme.png)
-
-Details for specific workflows are described below.
+* [[Git and GitHub definitions and notation]]
+* [[Overview of the MPI Forum's GitHub usage]]
+* [[Initial Git / GitHub setup]]
+* [[Clone the main MPI standards document repo]]
+* [[Creating Simple Pull Request]]
+* [[Working Group Example 1]]
+* [[Working Group Example 2]]
 
 # Workflows
 
