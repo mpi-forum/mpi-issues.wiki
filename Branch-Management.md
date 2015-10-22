@@ -12,7 +12,7 @@ At some point, the MPI Forum could be working on multiple versions of the Standa
 
 ### Merging with Multiple Versions ###
 
-When issues are created and pull requests are submitted, they should be pulled against the earliest branch to which they will apply. For instance, an errata item for MPI 3.1 should be submitted against the `mpi-3.x` branch. After it has finished the review process detailed on the [[Issue Workflow]] wiki page, it will be merged into the `mpi-3.x` branch. However, it should also be merged with the `mpi-4.x` branch (and any other later branch that exists). This process can be done most easily manually on a local copy of the repository by [cherry-picking](http://git-scm.com/docs/git-cherry-pick) the commit from one branch to another and [pushing](http://git-scm.com/docs/git-push) the updated branch back to the main repository on GitHub.
+When issues are created and pull requests are submitted, they should be pulled against the earliest branch to which they will apply. For instance, an errata item for MPI 3.1 should be submitted against the `mpi-3.x` branch. After it has finished the review process detailed on the [[How to file an MPI Forum issue ("ticket")]] wiki page, it will be merged into the `mpi-3.x` branch. However, it should also be merged with the `mpi-4.x` branch (and any other later branch that exists). This process can be done most easily manually on a local copy of the repository by [cherry-picking](http://git-scm.com/docs/git-cherry-pick) the commit from one branch to another and [pushing](http://git-scm.com/docs/git-push) the updated branch back to the main repository on GitHub.
 
 ## Tagging Versions of the Standard ##
 
