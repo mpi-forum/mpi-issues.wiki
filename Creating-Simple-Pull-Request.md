@@ -8,7 +8,12 @@ In this guide, we assume that your repository is set up in the same way as the [
 
 Before we do any work in the source of the MPI Standard, we should first create a new issue on the `mpi-forum/mpi-issues` repository.  For our example, we will be creating a new API function called `MPI_AWESOME`.
 
-First, [create a new issue on the public `mpi-forum/mpi-issues` repository](https://github.com/mpi-forum/mpi-issues/issues/new):
+1. Click to [create a new issue](https://github.com/mpi-forum/mpi-issues/issues/new) on the public [`mpi-forum/mpi-issues`](https://github.com/mpi-forum/mpi-issues) repository.
+1. Fill in a good title for the issue.
+1. Fill in a good description for the issue.
+3. Pick appropriate labels for the issue (off to the right).
+
+For example: 
 
 ![Screenshot Showing the MPI_AWESOME Issue](https://raw.githubusercontent.com/wiki/mpi-forum/mpi-issues/attachments/create-issue.png)
 
