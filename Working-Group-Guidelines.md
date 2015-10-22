@@ -35,13 +35,37 @@ Just as working groups are welcome to self-organize, how each working group deci
 
 While a working group is working on issues that are not ready for the full MPI Forum, it should create branches on it's own fork of the source (`mpiwg-<wg>/mpi-standard`). We don't suggest using the branches inherited from the main `mpi-forum` repository (`mpi-y.x`) internally as these branches should remain mirrors of their respective branches in the `mpi-forum` repository to make it easy to track the work of the full forum.
 
-Working groups are free to create their own workflows to use branches internally. Here are two examples from the fault tolerance working group and the tools working group:
+Working groups are free to create their own workflows to use branches internally.  Below are two examples from the fault tolerance working group and the tools working group
 
-* **[Option 1](Working Group Example 1):** The Fault Tolerance working group acts as an single individual in the usual Git Flow model. It uses individual branches for each issue which are not integrated internally. Each branch has its own pull request back to the main `mpi-forum/mpi-standard` repository. For larger issues, such as User Level Failure Mitigation, a new branch called `ulfm/master` was created which contains the current version of the proposal. Because the proposal is too large for one person to manage on their own, other branches are created within the working group repository and pull requests link those branches back to the `ulfm/master` branch. When ULFM is ready to go to the full MPI Forum, the entire `ulfm/master` branch will get a pull request back to the main MPI Forum repository.
+### Model option 1: Fault Tolerance Working Group
+
+The Fault Tolerance working group acts as an single individual in the usual [Git Flow model](https://guides.github.com/introduction/flow/):
+
+* It uses individual branches for each issue which are not integrated internally.
+* Each branch has its own pull request back to the main `mpi-forum/mpi-standard` repository.
+* For larger issues, such as User Level Failure Mitigation, a new branch called `ulfm/master` was created which contains the current version of the proposal. Because the proposal is too large for one person to manage on their own, other branches are created within the working group repository and pull requests link those branches back to the `ulfm/master` branch. When ULFM is ready to go to the full MPI Forum, the entire `ulfm/master` branch will get a pull request back to the main MPI Forum repository.
+
 ![MPI Forum working group workflow option 1](https://raw.githubusercontent.com/wiki/mpi-forum/mpi-issues/attachments/mpi-wg-workflow-option1.png)
-* **[Option 2](Working Group Example 2):** Another example is from the Tools working group, where individuals contribute to the working group before contributing to the main MPI Forum repository. A separate branch exists to integrate all tickets which lets someone checkout a single branch containing all of the work being done by the working group. Individuals clone the working group's `mpi-standard` repository to create new branches for each issue. Pull requests link these branches back to the working group's integration branch. When a pull request is accepted, the branch is merged into the integration branch and a new pull request is filed from the branch to the main MPI Forum repository.
+
+[See this wiki page](Working Group Example 1) for example Git commands to effect this model.
+
+### Model option 2: Tools Working Group
+
+Another example is from the Tools working group, where individuals contribute to the working group before contributing to the main MPI Forum repository. 
+
+* A separate branch exists to integrate all tickets which lets someone checkout a single branch containing all of the work being done by the working group. 
+* Individuals clone the working group's `mpi-standard` repository to create new branches for each issue. 
+* Pull requests link these branches back to the working group's integration branch.
+* When a pull request is accepted, the branch is merged into the integration branch and a new pull request is filed from the branch to the main MPI Forum repository.
+
 ![MPI Forum working group workflow option 2](https://raw.githubusercontent.com/wiki/mpi-forum/mpi-issues/attachments/mpi-wg-workflow-option2.png)
 
-When the text is ready, someone from the working group should create an issue on the main MPI Forum issues repository [`mpi-forum/mpi-issues`](http://github.com/mpi-forum/mpi-issues) and create a pull request from the working group's fork of mpi-standard back to the main repository [`mpi-forum/mpi-standard`](http://github.com/mpi-forum/mpi-standard). From this point, the [[Issue Workflow]] should be followed.
+[See this wiki page](Working Group Example 2) for example Git commands to effect this model.
 
-Remember that any issues that are internal to the working group are not considered the "official issue" and therefore don't count as publicizing for readings/votes/etc. Only the issues in the main [`mpi-forum/mpi-issues`](http://github.com/mpi-forum/mpi-issues) repository fulfill the requirements.
+## Common to both models
+
+When the text is ready, someone from the Working Group should create an issue on the main MPI Forum issues repository [`mpi-forum/mpi-issues`](http://github.com/mpi-forum/mpi-issues) and create a pull request from the working group's fork of `mpi-standard` back to the main repository [`mpi-forum/mpi-standard`](http://github.com/mpi-forum/mpi-standard). 
+
+From this point, the [[Issue Workflow]] should be followed.
+
+Remember that any issues that exist in the Working Group repositories are not considered "official," and therefore don't count as publicizing for readings/votes/etc.  Only the issues created in the main [`mpi-forum/mpi-issues`](http://github.com/mpi-forum/mpi-issues) repository fulfill the requirements.
