@@ -26,7 +26,7 @@ If you're just getting started with Git, GitHub, and/or the MPI Forum's usage of
 * [[Working Group Guidelines]]: Guidelines and suggestions for how Working Groups should interact with their repo and the main MPI Forum repo.
   * **NOTE:** This wiki pages shows two suggested models for Working Groups.  Example git commands for each of the two suggested models are described in wiki pages below.
 
-* There are three typical ways to file a pull request:
+* There are three typical ways to create a GitHub pull request:
   1. [[Creating Simple Pull Request]]: The Git/GitHub process for proposing new text directly into the MPI standard repo (i.e., without going through a Working Group).
   1. [[Working Group Example 1]]: The Git/GitHub process for proposing text the first model for Working Groups (i.e., the Fault Tolerance Working Group (FTWG) repo), and then up into the main MPI Forum repo.
   1. [[Working Group Example 2]]: The Git/GitHub process for proposing text the second model for Working Groups (i.e., the Tools Working Group repo), and then up into the main MPI Forum repo.
