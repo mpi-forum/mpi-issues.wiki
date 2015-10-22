@@ -21,10 +21,10 @@ If you're just getting started with Git, GitHub, and/or the MPI Forum's usage of
 * [[Branch Management]]: How the MPI Forum manages its Git branches in the [`mpi-forum/mpi-standard`](https://github.com/mpi-forum/mpi-standard/) repository.
 
 * [[How to file an MPI Forum issue ("ticket")]]: High-level workflow for filing a GitHub issue and corresponding GitHub pull request to add/edit/delete text in an MPI document.
-  * **NOTE:** This wiki page focuses on the GitHub mechanisms.  Examples of corresponding Git commands for filing a GitHub pull request are on wiki pages below.
+  * **NOTE:** This wiki page focuses on GitHub mechanisms.  Examples of corresponding Git commands for filing a GitHub pull request are described in other wiki pages, below.
 
 * [[Working Group Guidelines]]: Guidelines and suggestions for how Working Groups should interact with their repo and the main MPI Forum repo.
-  * **NOTE:** This wiki pages shows two suggested models for Working Groups.  Example git commands for each of the two suggested models are described in wiki pages below.
+  * **NOTE:** This wiki pages shows two suggested models for Working Groups.  Example git commands for each of the two suggested models are described in other wiki pages, below.
 
 * There are three typical ways to create a GitHub pull request:
   1. [[Creating Simple Pull Request]]: The Git/GitHub process for proposing new text directly into the MPI standard repo (i.e., without going through a Working Group).
