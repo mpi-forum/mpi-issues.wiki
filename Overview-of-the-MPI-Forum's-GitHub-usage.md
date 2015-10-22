@@ -2,6 +2,7 @@ Each MPI Forum working group has its own Github organization and repository(ies)
 
 * [Fault Tolerance Working Group](https://github.com/mpiwg-ft)
 * [Hybrid Working Group](https://github.com/mpiwg-hybrid)
+* [Large Count Working Group](https://github.com/mpiwg-large-count)
 * [Point to Point Working Group](https://github.com/mpiwg-p2p)
 * [RMA Working Group](https://github.com/mpiwg-rma)
 * [Tools Working Group](https://github.com/mpiwg-tools)
