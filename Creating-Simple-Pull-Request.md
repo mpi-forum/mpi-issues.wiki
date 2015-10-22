@@ -28,7 +28,7 @@ Note that the issue number is `mpi-forum/mpi-issues#8`. This will be important l
 
 # Create a Private Pull Request
 
-Once you have created the public issue, then you need to create a private pull request with the specific LaTeX source code changes to put into the MPI standard document.
+Once you have created the public issue, then you need to edit LaTeX source files to effect your proposed change, push them to your personal GitHub fork, and then create a private pull request to request to bring those changes to the official MPI Forum git repository.
 
 ## Update Local Git Repository
 
@@ -222,7 +222,7 @@ $ git graph
 * f815aa20 Final updates for 3.1.  This version was posted
 ```
 
-## Submit Pull Request
+## Create the Private Pull Request
 
 Now that we have our changes pushed to the `myfork` remote (which is simply a name that refers to your personal Git repository that is a fork of the corresponding MPI Forum repository -- in this example, it refers to `wesbland/mpi-standard`), it's time to create the *pull request* back to the `mpi-forum/mpi-standard` repository.
 
