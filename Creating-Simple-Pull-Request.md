@@ -11,7 +11,8 @@ Before we do any work in the source of the MPI Standard, we should first create 
 1. Click to [create a new issue](https://github.com/mpi-forum/mpi-issues/issues/new) on the public [`mpi-forum/mpi-issues`](https://github.com/mpi-forum/mpi-issues) repository.
 1. Fill in a good title for the issue.
 1. Fill in a good description for the issue.
-3. Pick appropriate labels for the issue (off to the right).
+1. Pick appropriate labels for the issue (off to the right).
+1. Pick an appropriate milestone for the issue (off to the right, below the labels).
 
 For example: 
 
