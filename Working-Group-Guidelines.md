@@ -66,6 +66,6 @@ Another example is from the Tools working group, where individuals contribute to
 
 When the text is ready, someone from the Working Group should create an issue on the main MPI Forum issues repository [`mpi-forum/mpi-issues`](http://github.com/mpi-forum/mpi-issues) and create a pull request from the working group's fork of `mpi-standard` back to the main repository [`mpi-forum/mpi-standard`](http://github.com/mpi-forum/mpi-standard). 
 
-From this point, the [[How to file an MPI Forum issue ("ticket")]] should be followed.
+From this point, the [[How to file an MPI Forum issue ("ticket")]] workflow should be followed.
 
 Remember that any issues that exist in the Working Group repositories are not considered "official," and therefore don't count as publicizing for readings/votes/etc.  Only the issues created in the main [`mpi-forum/mpi-issues`](http://github.com/mpi-forum/mpi-issues) repository fulfill the requirements.
