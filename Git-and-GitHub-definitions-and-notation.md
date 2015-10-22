@@ -25,4 +25,4 @@ GitHub has two main concepts that we should define before going further:
 
 We have a GitHub organization named `mpi-forum`.  In that `mpi-forum` GitHub organization, we have an `mpi-standard` repository that contains the LaTeX source code for the MPI standard documents.  We have also added a bunch of users to the `mpi-forum` organization, and then given specific permissions to those users to allow them to read, write, and administrate its repositories.
 
-The GitHub notation for to absolutely, uniquely specify this repository is [`mpi-forum/mpi-standard`](https://github.com/mpi-forum/mpi-standard/) (i.e., the `mpi-standard` repo in the `mpi-forum` organization).
+The GitHub notation to absolutely, uniquely specify this repository is [`mpi-forum/mpi-standard`](https://github.com/mpi-forum/mpi-standard/) (i.e., the `mpi-standard` repo in the `mpi-forum` organization).
