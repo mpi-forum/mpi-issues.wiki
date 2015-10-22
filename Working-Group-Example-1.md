@@ -1,4 +1,6 @@
-This page gives an example of one possible way of using working group organizations to keep track of issues, branches, and pull requests within a working group. This model is the one used by the [Fault Tolerance Working Group](https://github.com/mpiwg-ft/). [Another example](Working Group Example 2) shows how the Tools Working Group operates.
+This page gives an example of one possible way of using working group organizations to keep track of issues, branches, and pull requests within a working group. This model is the one used by the [Fault Tolerance Working Group](https://github.com/mpiwg-ft/).
+
+[Another example](Working Group Example 2) shows how the Tools Working Group operates.
 
 In this guide, we assume that your repository is set up in the same way as the [[Initial Git setup]] guide.
 
