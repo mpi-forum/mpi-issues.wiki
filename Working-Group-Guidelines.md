@@ -6,7 +6,7 @@ MPI Forum Working Groups are set up as their own GitHub organizations. This make
 
 ## Setup
 
-Most working groups already have an organization set up for them. The list of current working groups can be found on the [main wiki page](https://github.com/mpi-forum/mpi-issues/wiki). If your working group does not have an organization yet, you are welcome to set one up yourself. Recommended steps for doing this are:
+Most working groups already have an organization set up for them. The list of current working groups can be found on the [main wiki page](https://svn.mpi-forum.org/trac/mpi-forum-web/wiki). If your working group does not have an organization yet, you are welcome to set one up yourself. Recommended steps for doing this are:
 
 * Create a new GitHub Organization.
   * Use the open-source (free) version.
