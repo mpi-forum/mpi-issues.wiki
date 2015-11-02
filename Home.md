@@ -16,6 +16,11 @@ If you're just getting started with Git, GitHub, and/or the MPI Forum's usage of
 1. [[Clone the main MPI standards document repo]]
 1. [[Fork the MPI Forum mpi standard repo (on GitHub)]]
 
+Wesley Bland ([@wesbland](https://github.com/wesbland/)) and Jeff Squyres ([@jsquyres](https://github.com/jsquyres/)) recorded an "MPI Forum Intro to Git and GitHub" Webex session on 2 Nov 2015:
+
+1. Link to the Webex recording (coming soon)
+1. [Link to the slides](https://docs.google.com/presentation/d/1QREx9kFPITvAeg5SP08QR3E7zJdF5X48g98PMD_azEo/edit?usp=sharing)
+
 # Workflows
 
 * [[Branch Management]]: How the MPI Forum manages its Git branches in the [`mpi-forum/mpi-standard`](https://github.com/mpi-forum/mpi-standard/) repository.
