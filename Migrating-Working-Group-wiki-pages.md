@@ -16,7 +16,7 @@ Migrating your wiki pages is not difficult.  The general workflow is:
 1. Open a Trac wiki page
 1. Click "Edit this page" (just like you would have edited the page before)
 1. Select all the text and copy it
-1. Open a new, corresponding wiki page in your working group's Github organization
+1. Open a new, corresponding wiki page in your working group's Github organization (list of pages [here](https://github.com/mpi-forum/mpi-issues/wiki))
 1. Paste the content in
 1. Make any minor changes to accommodate the different wiki styles
 1. Save the Github wiki page
