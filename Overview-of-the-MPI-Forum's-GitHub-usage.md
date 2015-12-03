@@ -1,11 +1,4 @@
-Each MPI Forum working group has its own Github organization and repository(ies):
-
-* [Fault Tolerance Working Group](https://github.com/mpiwg-ft)
-* [Hybrid Working Group](https://github.com/mpiwg-hybrid)
-* [Large Count Working Group](https://github.com/mpiwg-large-count)
-* [Point to Point Working Group](https://github.com/mpiwg-p2p)
-* [RMA Working Group](https://github.com/mpiwg-rma)
-* [Tools Working Group](https://github.com/mpiwg-tools)
+Each MPI Forum working group has its own Github organization and repository(ies). You can find them on the main [wiki page](https://github.com/mpi-forum/mpi-issues/wiki).
 
 The idea is that each working group does work in their own organization, and then:
 
