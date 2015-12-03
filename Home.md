@@ -4,6 +4,17 @@ Welcome to the MPI Standard issues repository.
 
 This repository is public to allow anyone to participate in the MPI Forum by viewing and contributing to issues. The associated source code for the MPI Standard however, is kept private to avoid allowing unofficial copies of the MPI Standard to be easily created (see below for how to request access to this private repository).
 
+# Working Groups
+
+If you're looking for the homes of the various working groups involved in the MPI Forum, here's a list:
+
+* [Fault Tolerance Working Group](https://github.com/mpiwg-ft)
+* [Hybrid Working Group](https://github.com/mpiwg-hybrid)
+* [Large Count Working Group](https://github.com/mpiwg-large-count)
+* [Point to Point Working Group](https://github.com/mpiwg-p2p)
+* [RMA Working Group](https://github.com/mpiwg-rma)
+* [Tools Working Group](https://github.com/mpiwg-tools)
+
 # Getting Started
 
 If you're just getting started with Git, GitHub, and/or the MPI Forum's usage of Git+GitHub, you should probably read the following wiki pages in order.
