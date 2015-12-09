@@ -1,3 +1,6 @@
+Previous: [[Access to the MPI Forum private repository]]<br>
+Next: [[Fork the MPI Forum mpi standard repo (on GitHub)]]
+***
 Once you have been granted access to the [`mpi-forum/mpi-standard`](https://github.com/mpi-forum/mpi-standard/) repository, and after you have authenticated to GitHub, you can *clone* the primary MPI Forum repository for the MPI standard document to our local machine.  This gives us a complete local copy of the repository and its history:
 
 ```sh
@@ -83,3 +86,6 @@ From github.com:mpiwg-ft/mpi-standard
 ```
 
 Note, too, that you can `git fetch --all`, which will fetch all data from all remotes.
+***
+Previous: [[Access to the MPI Forum private repository]]<br>
+Next: [[Fork the MPI Forum mpi standard repo (on GitHub)]]
