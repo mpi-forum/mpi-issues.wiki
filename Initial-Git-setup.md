@@ -1,3 +1,6 @@
+Previous: [[Overview of the MPI Forum's GitHub usage]]<br>
+Next: [[Initial GitHub setup]]
+***
 ## Configuring Git (minimum)
 
 At a minimum, you must configure Git to tell it your name and email address.  Your name and email address will be associated with all commits that you make into the MPI Forum's repository.
@@ -38,3 +41,6 @@ You can also place the following in your `$HOME/.gitconfig` file.  These are all
 [alias]
         graph = log --graph --decorate --abbrev-commit --pretty=oneline
 ``` 
+***
+Previous: [[Overview of the MPI Forum's GitHub usage]]<br>
+Next: [[Initial GitHub setup]]
