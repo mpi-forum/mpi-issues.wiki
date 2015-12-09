@@ -1,3 +1,6 @@
+Previous: [[Initial Git setup]]<br>
+Next: [[Access to the MPI Forum private repository]]
+***
 ## Obtain a GitHub Account
 
 If you don't have a GitHub account (i.e., you're not logged in to Github), sign up at the top of this page by clicking the green sign up button.
@@ -19,3 +22,6 @@ On the top portion of this window, you can set the notification settings for all
 ![Watch Settings](https://raw.githubusercontent.com/wiki/mpi-forum/mpi-issues/attachments/watch-settings.png)
 
 In the bottom of the Notification Center, you can change email notification settings for each organization (working group) where you are a member. For instance, if your work email address and personal email addresses are attached to the same GitHub account, you can use this to keep the notifications in the right places.
+***
+Previous: [[Initial Git setup]]<br>
+Next: [[Access to the MPI Forum private repository]]
