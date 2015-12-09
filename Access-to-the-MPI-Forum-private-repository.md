@@ -1,4 +1,4 @@
-Previous: [[Initial GitHub setup]]
+Previous: [[Initial GitHub setup]]<br>
 Next: [[Clone the main MPI standards document repo]]
 ***
 Access to the private [`mpi-forum/mpi-standard`](https://github.com/mpi-forum/mpi-standard/) repository will be freely granted to anyone willing to agree to these requirements:
@@ -11,5 +11,5 @@ These requirements are not meant to be exclusionary; they are only intended to p
 
 To get access to the private source repository, send an email to Wesley Bland ([@wesbland](https://github.com/wesbland)) or Jeff Squyres ([@jsquyres](https://github.com/jsquyres)).
 ***
-Previous: [[Initial GitHub setup]]
+Previous: [[Initial GitHub setup]]<br>
 Next: [[Clone the main MPI standards document repo]]
