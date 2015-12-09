@@ -1,4 +1,4 @@
-Previous: [[Git and GitHub definitions and notation]]
+Previous: [[Git and GitHub definitions and notation]]<br>
 Next: [[Initial Git setup]]
 ***
 Each MPI Forum working group has its own Github organization and repository(ies). You can find them on the main [wiki page](https://github.com/mpi-forum/mpi-issues/wiki).
@@ -12,5 +12,5 @@ It looks like this:
 
 ![Overview of MPI Forum github usage](https://raw.githubusercontent.com/wiki/mpi-forum/mpi-issues/attachments/general-mpi-forum-github-scheme.png)
 ***
-Previous: [[Git and GitHub definitions and notation]]
+Previous: [[Git and GitHub definitions and notation]]<br>
 Next: [[Initial Git setup]]
