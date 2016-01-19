@@ -8,6 +8,7 @@ This repository is public to allow anyone to participate in the MPI Forum by vie
 
 If you're looking for the homes of the various working groups involved in the MPI Forum, here's a list:
 
+* [Collectives Working Group](https://github.com/mpiwg-coll)
 * [Fault Tolerance Working Group](https://github.com/mpiwg-ft)
 * [Hybrid Working Group](https://github.com/mpiwg-hybrid)
 * [Large Count Working Group](https://github.com/mpiwg-large-count)
