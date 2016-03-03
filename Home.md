@@ -15,6 +15,7 @@ If you're looking for the homes of the various working groups involved in the MP
 * [Persistence Working Group](https://github.com/mpiwg-persistence)
 * [Point to Point Working Group](https://github.com/mpiwg-p2p)
 * [RMA Working Group](https://github.com/mpiwg-rma)
+* [Sessions Working Group](https://github.com/mpiwg-sessions)
 * [Tools Working Group](https://github.com/mpiwg-tools)
 
 # Getting Started
