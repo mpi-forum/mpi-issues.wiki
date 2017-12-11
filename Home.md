@@ -10,6 +10,7 @@ If you're looking for the homes of the various working groups involved in the MP
 
 * [Collectives Working Group](https://github.com/mpiwg-coll)
 * [Fault Tolerance Working Group](https://github.com/mpiwg-ft)
+* [Hardware Topology Working Group](https://github.com/mpiwg-hw-topology)
 * [Hybrid Working Group](https://github.com/mpiwg-hybrid)
 * [Large Count Working Group](https://github.com/mpiwg-large-count)
 * [Persistence Working Group](https://github.com/mpiwg-persistence)
