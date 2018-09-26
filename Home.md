@@ -8,16 +8,16 @@ This repository is public to allow anyone to participate in the MPI Forum by vie
 
 If you're looking for the homes of the various working groups involved in the MPI Forum, here's a list:
 
-* [Collectives Working Group](https://github.com/mpiwg-coll)
-* [Fault Tolerance Working Group](https://github.com/mpiwg-ft)
-* [Hardware Topology Working Group](https://github.com/mpiwg-hw-topology)
-* [Hybrid Working Group](https://github.com/mpiwg-hybrid)
-* [Large Count Working Group](https://github.com/mpiwg-large-count)
-* [Persistence Working Group](https://github.com/mpiwg-persistence)
-* [Point to Point Working Group](https://github.com/mpiwg-p2p)
-* [RMA Working Group](https://github.com/mpiwg-rma)
-* [Sessions Working Group](https://github.com/mpiwg-sessions)
-* [Tools Working Group](https://github.com/mpiwg-tools)
+* [Collectives Working Group](https://github.com/mpiwg-coll/coll-issues)
+* [Fault Tolerance Working Group](https://github.com/mpiwg-ft/ft-issues)
+* [Hardware Topology Working Group](https://github.com/mpiwg-hw-topology/hw-topology-issues)
+* [Hybrid Working Group](https://github.com/mpiwg-hybrid/hybrid-issues/wiki)
+* [Large Count Working Group](https://github.com/mpiwg-large-count/large-count-issues)
+* [Persistence Working Group](https://github.com/mpiwg-persistence/persistence-issues)
+* [Point to Point Working Group](https://github.com/mpiwg-p2p/p2p-issues/wiki)
+* [RMA Working Group](https://github.com/mpiwg-rma/rma-issues/wiki/RMA-Working-Group-Wiki)
+* [Sessions Working Group](https://github.com/mpiwg-sessions/sessions-issues/wiki)
+* [Tools Working Group](https://github.com/mpiwg-tools/tools-issues)
 
 # Getting Started
 
