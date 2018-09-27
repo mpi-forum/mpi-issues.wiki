@@ -18,6 +18,7 @@ If you're looking for the homes of the various working groups involved in the MP
 * [RMA Working Group](https://github.com/mpiwg-rma/rma-issues/wiki/RMA-Working-Group-Wiki)
 * [Sessions Working Group](https://github.com/mpiwg-sessions/sessions-issues/wiki)
 * [Tools Working Group](https://github.com/mpiwg-tools/tools-issues)
+* [I/O Working Group](https://github.com/mpiwg-io/io-issues)
 
 # Getting Started
 
