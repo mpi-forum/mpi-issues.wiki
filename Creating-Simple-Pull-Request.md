@@ -34,7 +34,7 @@ Once you have created the public issue, then you need to edit LaTeX source files
 
 Before starting, make sure that we have the most up to date changes from the main `mpi-forum/mpi-standard` repository. This can be done by pulling that changes into our local Git repository.  
 
-First, we should checkout the branch where we will be basing our work. Here, we will assume that our issue is related to MPI-3, and will therefore use the branch `mpi-3.x`.
+First, we should checkout the branch where we will be basing our work. Here, we will assume that our issue is related to MPI-3, and will therefore use the branch `mpi-3.x`. **If your issue applies to multiple versions of MPI (for example, it applies to MPI-3.x and MPI-4.x hasn't been released yet to close the 3.x line), use the earliest version of MPI and when the pull request is merged, it can be re-applied to the later branches.**
 
 ```sh
 $ git checkout mpi-3.x
