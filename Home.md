@@ -12,7 +12,7 @@ If you're looking for the homes of the various working groups involved in the MP
 * [Fault Tolerance Working Group](https://github.com/mpiwg-ft/ft-issues)
 * [Hardware Topology Working Group](https://github.com/mpiwg-hw-topology/hw-topology-issues)
 * [Hybrid Working Group](https://github.com/mpiwg-hybrid/hybrid-issues/wiki)
-* [Large Count Working Group](https://github.com/mpiwg-large-count/large-count-issues)
+* [Large Count Working Group](https://github.com/mpiwg-large-count/large-count-issues/wiki)
 * [Persistence Working Group](https://github.com/mpiwg-persistence/persistence-issues)
 * [Point to Point Working Group](https://github.com/mpiwg-p2p/p2p-issues/wiki)
 * [RMA Working Group](https://github.com/mpiwg-rma/rma-issues/wiki/RMA-Working-Group-Wiki)
