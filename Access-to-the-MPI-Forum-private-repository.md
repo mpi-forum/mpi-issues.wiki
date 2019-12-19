@@ -9,7 +9,13 @@ Access to the private [`mpi-forum/mpi-standard`](https://github.com/mpi-forum/mp
 
 These requirements are not meant to be exclusionary; they are only intended to prevent unofficial versions of the MPI Standard from being created and causing confusion for users.
 
-To get access to the private source repository, send an email request containing your GitHub ID to Wesley Bland ([@wesbland](https://github.com/wesbland)) or Jeff Squyres ([@jsquyres](https://github.com/jsquyres)).
+To get access to the private source repository, send an email request containing:
+
+1. A statement agreeing to the above conditions
+1. Your GitHub ID
+
+to Wesley Bland ([@wesbland](https://github.com/wesbland)) or Jeff Squyres ([@jsquyres](https://github.com/jsquyres)).
+
 ***
 Previous: [[Initial GitHub setup]]<br>
 Next: [[Clone the main MPI standards document repo]]
