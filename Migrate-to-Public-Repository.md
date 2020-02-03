@@ -162,7 +162,7 @@ earlier), click the "New pull request" button next to it:
 
 You should see the familiar web page to create a pull request from the branch you chose. You'll need
 to make sure that the "base repository", "base", and "head repository" fields at the top of the page
-matches what your notes from before say. Specifically, make sure you have the right bases as there
+matches your notes from before. Specifically, make sure you have the right bases as there
 could be lots of options there and you want to use the correct branch for your pull request:
 
 ![Pull Request Bases](https://raw.githubusercontent.com/wiki/mpi-forum/mpi-issues/attachments/pr_bases.png)
