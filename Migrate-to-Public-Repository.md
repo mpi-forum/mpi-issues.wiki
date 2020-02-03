@@ -7,7 +7,7 @@ make three things easier:
 2. Contributing to the MPI Standard by both active and casual members of the MPI Forum
 3. Alleviating concerns about future billing costs
 
-View a high level slide deck from the February 2020 meeting here: https://github.com/mpi-forum/mpi-forum.github.io/raw/master/slides/2020/02/2020-02-19-MPI-Standard-Public.pptx
+View a high level slide deck from the February 2020 meeting [here](https://github.com/mpi-forum/mpi-forum.github.io/raw/master/slides/2020/02/2020-02-19-MPI-Standard-Public.pptx)
 
 ## What Does This Mean to Me?
 
