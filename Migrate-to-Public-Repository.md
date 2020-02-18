@@ -25,10 +25,11 @@ group, but if a working group would like to take care of it themselves, they're 
 
 1. Note any open pull requests based on branches in your repository.
 1. Download a copy of all your branches from your private fork.
-1. Delete your current fork from your GitHub account (not your laptop).
+1. Rename your current fork.
 1. Create a new fork from your GitHub account.
 1. Push all your branches back to your new fork.
 1. Re-create any pull requests.
+1. Delete your current fork from your GitHub account (not your laptop).
 
 ## How Do I Do This?
 
@@ -80,30 +81,19 @@ You'll see something that looks like this:
 
 ![Repository Branch List](https://raw.githubusercontent.com/wiki/mpi-forum/mpi-issues/attachments/repo_branch_list.png)
 
-### Delete Current GitHub Fork
+### Rename Current GitHub Fork
 
-This is the scary part, but if you did both things above, you'll have all of your data so nothing
-will be lost. Also, I've made a backup of everyone's repository who appears on
-[this](https://github.com/mpi-forum/mpi-standard/network/members) page as of 2020-01-29, so in the
-worst case, I (Wes) have your data.
-
-If you had anything else in your GitHub repository that I haven't covered above (e.g. wiki pages,
-issues, etc.), you'll need to preserve those yourself since I don't think anyone actually does use
-those on their private forks. If you don't know what do to for that, ask me and I can help you.
-
-Go to your repository's setting page:
+Here we'll rename the current fork just to be sure that the old data still exists in case there's a
+problem later. Go to your repository's setting page:
 
 https://github.com/<your_username_here>/mpi-standard/settings
 
 ![Repository Setting Page](https://raw.githubusercontent.com/wiki/mpi-forum/mpi-issues/attachments/repo_setting_page.png)
 
-Scroll all the way down to the red box labeled "Danger Zone" and click on "Delete this repository".
+Edit the name of your repository in the name box. Change it to something that is an obvious backup
+name so you remember which one to delete later (e.g. `mpi-standard-bak`).
 
-![Repository Delete Button](https://raw.githubusercontent.com/wiki/mpi-forum/mpi-issues/attachments/repo_delete_button.png)
-
-Type in the name of your repository (bold text in the pop up window) and click the button. Your
-GitHub repository is now gone, but fear not! All of your repository data is on your laptop and your
-pull request list is in your notebook. Now we'll put them all back in GitHub.
+![Repository Rename](https://raw.githubusercontent.com/wiki/mpi-forum/mpi-issues/attachments/rename_repo.png)
 
 ### Create New GitHub Fork
 
@@ -197,5 +187,30 @@ edit these things since I have permission to do so.
 Once you've done this for each of your pull requests, you should be all done. It's not necessary to
 do this for closed pull requests since those branches could have been deleted anyway. Just worry
 about the open ones.
+
+### Delete Current GitHub Fork
+
+This is the scary part, but if you did both things above, you'll have all of your data in it's new
+location so nothing will be lost. Also, I've made a backup of everyone's repository who appears on
+[this](https://github.com/mpi-forum/mpi-standard/network/members) page as of 2020-02-18, so in the
+worst case, I (Wes) have your data.
+
+If you had anything else in your GitHub repository that I haven't covered above (e.g. wiki pages,
+issues, etc.), you'll need to preserve those yourself since I don't think anyone actually does use
+those on their private forks. If you don't know what do to for that, ask me and I can help you.
+
+Go to your repository's setting page:
+
+https://github.com/<your_username_here>/mpi-standard/settings
+
+![Repository Setting Page](https://raw.githubusercontent.com/wiki/mpi-forum/mpi-issues/attachments/repo_setting_page.png)
+
+Scroll all the way down to the red box labeled "Danger Zone" and click on "Delete this repository".
+
+![Repository Delete Button](https://raw.githubusercontent.com/wiki/mpi-forum/mpi-issues/attachments/repo_delete_button.png)
+
+Type in the name of your repository (bold text in the pop up window) and click the button. Your
+GitHub repository is now gone, but fear not! All of your repository data is on your laptop and your
+pull request list is in your notebook. Now we'll put them all back in GitHub.
 
 If you have any questions, ask me (Wes Bland) and I can help out. Good luck!
