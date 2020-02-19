@@ -20,6 +20,10 @@ If you're looking for the homes of the various working groups involved in the MP
 * [Tools Working Group](https://github.com/mpiwg-tools/tools-issues)
 * [I/O Working Group](https://github.com/mpiwg-io/io-issues)
 
+# Slack
+
+We have a Slack where people can collaborate on MPI Forum discussions (not meant to replace the mailing lists, but to augment them for those who would like to use them). You can get access to the Slack at [this link](https://join.slack.com/t/mpi-forum/shared_invite/enQtOTU5NjgwOTY4NTY0LTY3MDZjZmI3NWEzZTA0MzAyZWQ3ODE2MGYxZGQ0ZDY0MWRmZTBjNTJjOGM1MTk5MTc4M2MzOTEwYWNmMGUzNzY).
+
 # Getting Started
 
 If you're just getting started with Git, GitHub, and/or the MPI Forum's usage of Git+GitHub, you should probably read the following wiki pages in order.
