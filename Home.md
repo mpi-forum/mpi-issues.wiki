@@ -6,19 +6,7 @@ This repository is public to allow anyone to participate in the MPI Forum by vie
 
 # Working Groups
 
-If you're looking for the homes of the various working groups involved in the MPI Forum, here's a list:
-
-* [Collectives Working Group](https://github.com/mpiwg-coll/coll-issues)
-* [Fault Tolerance Working Group](https://github.com/mpiwg-ft/ft-issues)
-* [Hardware Topology Working Group](https://github.com/mpiwg-hw-topology/hw-topology-issues)
-* [Hybrid Working Group](https://github.com/mpiwg-hybrid/hybrid-issues/wiki)
-* [Large Count Working Group](https://github.com/mpiwg-large-count/large-count-issues/wiki)
-* [Persistence Working Group](https://github.com/mpiwg-persistence/persistence-issues)
-* [Point to Point Working Group](https://github.com/mpiwg-p2p/p2p-issues/wiki)
-* [RMA Working Group](https://github.com/mpiwg-rma/rma-issues/wiki/RMA-Working-Group-Wiki)
-* [Sessions Working Group](https://github.com/mpiwg-sessions/sessions-issues/wiki)
-* [Tools Working Group](https://github.com/mpiwg-tools/tools-issues)
-* [I/O Working Group](https://github.com/mpiwg-io/io-issues)
+If you're looking for the homes of the various working groups involved in the MPI Forum, that is maintained on the [website](https://www.mpi-forum.org/mpi-40/).
 
 # Slack
 
