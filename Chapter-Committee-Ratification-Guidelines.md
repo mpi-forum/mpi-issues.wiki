@@ -1,4 +1,3 @@
-# Chapter Committee Ratification Guidelines
 Before ratifying a new version of the MPI Standard, the chapter committees are responsible for reviewing their respective chapters and reporting any issues to the MPI Forum Chair and Secretary to be resolved.
 
 ## Review the Document
