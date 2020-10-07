@@ -44,6 +44,14 @@ Wesley Bland ([@wesbland](https://github.com/wesbland/)) and Jeff Squyres ([@jsq
   1. [[Working Group Example 1]]: The Git/GitHub process for proposing text the first model for Working Groups (i.e., the Fault Tolerance Working Group (FTWG) repo), and then up into the main MPI Forum repo.
   1. [[Working Group Example 2]]: The Git/GitHub process for proposing text the second model for Working Groups (i.e., the Tools Working Group repo), and then up into the main MPI Forum repo.
 
+## MPI 4.0 Ratification Procedure
+
+The general timeline and process for ratifying MPI 4.0 is outlined in [slides](https://github.com/mpi-forum/mpi-forum.github.io/blob/master/slides/2020/09/2020-09-30-rcm-frm-procedures.pptx?raw=true) presented by Wesley during the September 2020 Exceptional Virtual Meeting.
+
+Below are some specifics for Chapter Committees and the MPI Standard Document Editor to describe the specific process and steps to construct the final document.
+* [[Chapter Committee Ratification Guidelines]]: The chapter committees should follow these guidelines to review the document and report any issues.
+* [[MPI Standard Document Editor]]: The editor should follow these guidelines to construct the release candidates and final document.
+
 # Migration from Subversion / Trac
 
 * [[Timeline for the migration]]
