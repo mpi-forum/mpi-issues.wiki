@@ -25,8 +25,10 @@ First, the `mpi-4-rc` branch needs to be created. This will need to happen after
 ```sh
 # Check out the latest version of the mpi-4.x branch from the main repository
 $ git checkout mpi-4.x
+
 # Pull in the latest changes to the mpi-4.x branch from the main respository on GitHub
 $ git pull mpi-forum mpi-4.x
+
 # Create the new RC branch based on the current mpi-4.x branch
 $ git checkout -b mpi-4-rc
 ```
@@ -36,21 +38,27 @@ This is a sample of how to merge a pull request into your local `mpi-4-rc` branc
 ```sh
 # Check out the local mpi-4-rc branch
 $ git checkout mpi-4-rc
+
 # Pull in the latest changes to the mpi-4-rc branch from the main respository on GitHub
 $ git pull mpi-forum mpi-4-rc
+
 # Merge the upstream PR into the mpi-4-rc branch
 $ hub merge https://github.com/mpi-forum/mpi-standard/pull/1234
+
 # Resolve any conflicts if necessary. To see if there are any conflicts and get instructions
 # on how to mark them as resolved, check the status. It is possible that there will be conflicts
 # that appear when merging locally that do not show up on the pull request page on GitHub
 # becuase the pull request targets mpi-4.x  while the local branch is being merged into mpi-4-rc.
 $ git status
+
 # After the pull request has been merged locally (and any conflicts resolved, if necessary, confirm
 # that the branch looks correct by looking at a simplified version of the Git log. I set this as an
 # in my shell to glol.
 $ git log --graph --pretty='\''%Cred%h%Creset -%C(auto)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset'\'
+
 # If that graph looks correct, push the new version of the mpi-4-rc branch to GitHub
 $ git push mpi-forum mpi-4-rc
+
 # This will prompt you to create a pull request, but that can be ignored as we will not be merging
 # the mpi-4-rc branch back into the mpi-4.x branch
 ```
@@ -66,19 +74,25 @@ To keep the `mpi-4-rc` branch in sync, use a simple `git merge` and resolve any 
 # Check out the latest version of the mpi-4-rc branch
 $ git checkout mpi-4-rc
 $ git pull mpi-forum mpi-4-rc
+
 # Fetch (but do not yet merge) the latest version of the mpi-4.x branch
 $ git fetch mpi-forum
+
 # Now that the local metadata for the mpi-4.x branch is up to date, merge the two branches locally
 $ git merge mpi-forum/mpi-4.x
+
 # Resolve any conflicts if necessary. To see if there are any conflicts and get instructions
 # on how to mark them as resolved, check the status.
 $ git status
+
 # After the pull request has been merged locally (and any conflicts resolved, if necessary, confirm
 # that the branch looks correct by looking at a simplified version of the Git log. I set this as an
 # in my shell to glol (git log oneline).
 $ git log --graph --pretty='\''%Cred%h%Creset -%C(auto)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset'\'
+
 # If that graph looks correct, push the new version of the mpi-4-rc branch to GitHub
 $ git push mpi-forum mpi-4-rc
+
 # This will prompt you to create a pull request, but that can be ignored as we will not be merging
 # the mpi-4-rc branch back into the mpi-4.x branch
 ```
