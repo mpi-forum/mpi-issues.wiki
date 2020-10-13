@@ -50,7 +50,7 @@ The general timeline and process for ratifying MPI 4.0 is outlined in [slides](h
 
 Below are some specifics for Chapter Committees and the MPI Standard Document Editor to describe the specific process and steps to construct the final document.
 * [[Chapter Committee Ratification Guidelines]]: The chapter committees should follow these guidelines to review the document and report any issues.
-* [[MPI Standard Document Editor]]: The editor should follow these guidelines to construct the release candidates and final document.
+* [[MPI Standard Document Editor RC Guidelines]]: The editor should follow these guidelines to construct the release candidates and final document.
 
 # Migration from Subversion / Trac
 
